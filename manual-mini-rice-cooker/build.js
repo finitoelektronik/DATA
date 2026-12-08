@@ -3,7 +3,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
 const inp = process.argv[2] || 'brosur.html';
-const out = process.argv[3] || 'out/Brosur_Finito_RC-001_Lite.pdf';
+const out = process.argv[3] || 'out/Brosur_Finito_RC-002.pdf';
 (async () => {
   const b = await chromium.launch();
   const pg = await b.newPage();
