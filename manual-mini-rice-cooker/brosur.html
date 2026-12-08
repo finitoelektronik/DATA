@@ -19,7 +19,7 @@
   /* garis lipat & garis gunting */
   .fold { position: absolute; top: 5mm; bottom: 5mm; width: 0; border-left: .2mm solid #c8c8c8; z-index: 2; }
   .cutv { position: absolute; top: 5mm; bottom: 5mm; width: 0; border-left: .3mm dashed #888; z-index: 2; }
-  .cutv span { position: absolute; top: 50%; left: -2mm; transform: translateY(-50%); background: #fff; font-size: 9pt; line-height: 1; padding: .6mm 0; }
+  .cutv span { position: absolute; top: 69mm; left: -2mm; transform: translateY(-50%); background: #fff; font-size: 9pt; line-height: 1; padding: .6mm 0; }
 
   h2 { font-size: 7.6pt; font-weight: 800; letter-spacing: .03em; margin: 0 0 1.2mm; padding-bottom: .5mm; border-bottom: .3mm solid #111; }
   h2 + * { margin-top: 0; }
@@ -39,19 +39,23 @@
   .kartu h3 { font-size: 7.8pt; font-weight: 800; margin-bottom: 1.2mm; }
   .field { display: grid; grid-template-columns: 26mm 2mm 1fr; align-items: end; font-size: 6.3pt; font-weight: 600; margin-bottom: 1.6mm; }
   .field .v { border-bottom: .25mm dotted #222; height: 4mm; }
-  .cuth { position: relative; border-top: .3mm dashed #888; margin: 4.6mm -6.5mm 4.6mm; }
+  /* garis potong horizontal: posisi sama persis di sisi depan & belakang */
+  .cuth { position: absolute; left: 0; right: 0; top: 74mm; border-top: .3mm dashed #888; z-index: 2; }
   .cuth span { position: absolute; left: 50%; top: 0; transform: translate(-50%, -55%); background: #fff; padding: 0 1mm; font-size: 9pt; line-height: 1; }
+  .half { position: absolute; left: 6.5mm; right: 6.5mm; }
+  .half.atas { top: 8mm; }
+  .half.bawah { top: 78mm; }
 
   /* sampul */
-  .cover { display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 10mm; }
-  .cover .logo { width: 25mm; }
-  .cover .t1 { font-size: 13pt; font-weight: 800; letter-spacing: .02em; margin-top: 2.2mm; line-height: 1.1; }
-  .cover .t2 { font-size: 7pt; letter-spacing: .14em; color: #444; margin-top: .6mm; }
-  .cover .img { width: 42mm; margin-top: 1mm; }
-  .cover .model { font-size: 11pt; font-weight: 800; margin-top: 1mm; }
-  .cover .spec { font-size: 7pt; font-weight: 600; margin-top: .4mm; }
-  .cover .fn { font-size: 6.2pt; letter-spacing: .06em; margin-top: 1.4mm; color: #333; }
-  .cover .bk { margin-top: auto; font-size: 10.5pt; font-weight: 800; letter-spacing: .04em; padding-bottom: .5mm; }
+  .cover { display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; padding: 12mm 6.5mm 11mm; }
+  .cover .logo { width: 21mm; }
+  .cover .t1 { font-size: 14pt; font-weight: 800; letter-spacing: .02em; line-height: 1.1; }
+  .cover .t2 { font-size: 7pt; letter-spacing: .2em; color: #444; margin-top: .8mm; }
+  .cover .img { width: 50mm; }
+  .cover .model { font-size: 11.5pt; font-weight: 800; }
+  .cover .spec { font-size: 7.2pt; font-weight: 600; margin-top: .6mm; }
+  .cover .fn { font-size: 6pt; letter-spacing: .06em; margin-top: 1.6mm; color: #444; }
+  .cover .bk { font-size: 10pt; font-weight: 800; letter-spacing: .05em; border-top: .35mm solid #111; padding-top: 2mm; width: 78mm; }
 
   /* panel kontrol & bagian */
   figure svg { display: block; width: 100%; height: auto; }
@@ -72,6 +76,7 @@
 <section class="sheet">
   <!-- Panel 1: Kartu Layanan Purna Jual -->
   <div class="panel kartu">
+   <div class="half atas">
     <h1>Kartu Layanan Purna Jual</h1>
     <h3>Lembar Layanan Purna Jual /Toko</h3>
     <div class="field"><span>Nama Konsumen</span><span>:</span><span class="v"></span></div>
@@ -81,7 +86,9 @@
     <div class="field"><span>No. Seri Barang</span><span>:</span><span class="v"></span></div>
     <div class="field"><span>Nama Toko</span><span>:</span><span class="v"></span></div>
     <div class="field"><span>Tanggal Pembelian</span><span>:</span><span class="v"></span></div>
+   </div>
     <div class="cuth"><span>✂</span></div>
+   <div class="half bawah">
     <h3>Lembar Konsumen</h3>
     <div class="field"><span>Nama Konsumen</span><span>:</span><span class="v"></span></div>
     <div class="field"><span>Alamat</span><span>:</span><span class="v"></span></div>
@@ -90,6 +97,7 @@
     <div class="field"><span>No. Seri Barang</span><span>:</span><span class="v"></span></div>
     <div class="field"><span>Nama Toko</span><span>:</span><span class="v"></span></div>
     <div class="field"><span>Tanggal Pembelian</span><span>:</span><span class="v"></span></div>
+   </div>
   </div>
 
   <!-- Panel 2: Isi kardus, nama bagian, fungsi tombol -->
@@ -148,12 +156,10 @@
   <!-- Panel 3: Sampul -->
   <div class="panel cover">
     <img class="logo" src="assets/logo-finito.png" alt="Finito">
-    <div class="t1">PENANAK NASI MINI</div>
-    <div class="t2">MINI RICE COOKER</div>
+    <div><div class="t1">PENANAK NASI MINI</div><div class="t2">MINI RICE COOKER</div></div>
     <img class="img" src="assets/produk.jpg" alt="Finito Penanak Nasi Mini">
-    <div class="model">MODEL : RC-001 Lite</div>
-    <div class="spec">220V, 500Watt, 50Hz</div>
-    <div class="fn">COOK RICE • COOK PORRIDGE • HOT POT • KEEP WARM</div>
+    <div><div class="model">MODEL : RC-001 Lite</div><div class="spec">220V, 500Watt, 50Hz</div>
+      <div class="fn">COOK RICE • COOK PORRIDGE • HOT POT • KEEP WARM</div></div>
     <div class="bk">BUKU PETUNJUK PENGGUNAAN</div>
   </div>
 
@@ -213,6 +219,7 @@
 
   <!-- Panel 6: Ketentuan layanan purna jual (balik kartu) -->
   <div class="panel terms">
+   <div class="half atas">
     <h4>PERHATIAN :</h4>
     <ul class="dash">
       <li>Jaminan purna jual berlaku selama 1 (satu) tahun dari tanggal pembelian.</li>
@@ -222,6 +229,9 @@
       <li>Persyaratan melakukan klaim layanan purna jual yaitu pengguna harus membawa barang dan menunjukan kartu layanan purna jual, kemasan dan nota / faktur pembelian.</li>
       <li>Jaminan purna jual hanya berlaku untuk kerusakan mesin/ motor dan suku cadang yang dijamin dengan kerusakan disebabkan kesalahan pabrik / proses produksi dengan kondisi segel pabrik pada barang masih utuh.</li>
     </ul>
+   </div>
+    <div class="cuth"><span>✂</span></div>
+   <div class="half bawah">
     <h4>PROSEDUR KLAIM LAYANAN PURNA JUAL :</h4>
     <ul class="dash">
       <li>Konsumen datang ke pusat layanan purna jual / service center yang terdekat pada jam kerja dengan membawa persyaratan pengajuan klaim.</li>
@@ -235,6 +245,7 @@
       <li>Segel pabrik pada barang rusak atau mesin / motor / suku cadang / kabel power telah direparasi di tempat lain atau telah dimodifikasi.</li>
       <li>Kerusakan diakibatkan daya/voltase listrik pada saat pemakaian tidak stabil.</li>
     </ul>
+   </div>
   </div>
 
   <div class="fold" style="left:105mm"></div>
