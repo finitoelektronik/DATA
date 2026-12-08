@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Buku Petunjuk Penggunaan – Finito Mini Rice Cooker</title>
+<style>
+  @page { size: 90mm 130mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #888; }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; color: #111; font-size: 6.6pt; line-height: 1.38;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; font-feature-settings: "tnum" 0; }
+  .page { width: 90mm; height: 130mm; background: #fff; position: relative; overflow: hidden;
+          padding: 7mm 6mm 9mm 6mm; page-break-after: always; break-after: page; margin: 0 auto; }
+  @media screen { .page { margin: 6mm auto; box-shadow: 0 1mm 4mm rgba(0,0,0,.35); } }
+
+  /* ---------- Header / footer ---------- */
+  .runhead { position: absolute; top: 3mm; left: 6mm; right: 6mm; display: flex; justify-content: space-between;
+             font-size: 5pt; color: #777; letter-spacing: .02em; border-bottom: .2mm solid #ccc; padding-bottom: .8mm; }
+  .folio { position: absolute; bottom: 3.5mm; left: 0; right: 0; text-align: center; font-size: 5.5pt; color: #555; }
+  .folio b { display: inline-block; min-width: 5mm; padding: .3mm 1.2mm; background: #111; color: #fff; border-radius: 1mm; font-weight: 600; }
+
+  /* ---------- Type ---------- */
+  h1.sec { display: flex; align-items: center; gap: 1.6mm; font-size: 8.6pt; font-weight: 700; margin: 0 0 2.2mm;
+           padding: 1mm 2.4mm 1mm 1mm; background: #111; color: #fff; border-radius: 4mm; width: fit-content; letter-spacing: .01em; }
+  h1.sec .n { display: inline-grid; place-items: center; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: #fff; color: #111; font-size: 7.4pt; }
+  h2 { font-size: 7.2pt; font-weight: 700; margin: 2.2mm 0 1mm; padding-bottom: .5mm; border-bottom: .25mm solid #111; }
+  h3 { font-size: 6.8pt; font-weight: 700; margin: 1.6mm 0 .6mm; }
+  p { margin: 0 0 1.2mm; text-align: justify; hyphens: auto; }
+  ol, ul { margin: 0 0 1.2mm 3.6mm; }
+  li { margin: 0 0 .7mm; padding-left: .4mm; text-align: justify; hyphens: auto; }
+  ol.steps { list-style: none; margin-left: 0; counter-reset: s; }
+  ol.steps > li { counter-increment: s; position: relative; padding-left: 4.6mm; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: .1mm; width: 3.3mm; height: 3.3mm; border-radius: 50%;
+                          background: #111; color: #fff; font-size: 5.2pt; font-weight: 700; display: grid; place-items: center; line-height: 1; }
+  b, strong { font-weight: 700; }
+  .key { display: inline-block; font-size: 5.6pt; font-weight: 700; border: .25mm solid #111; border-radius: .8mm; padding: 0 .8mm; line-height: 1.35; white-space: nowrap; }
+  .small { font-size: 5.6pt; color: #444; }
+  .ph { background: #ffe86b; border-bottom: .2mm dashed #b08900; padding: 0 .4mm; font-weight: 600; white-space: nowrap; }
+
+  /* ---------- Boxes ---------- */
+  .box { border: .3mm solid #111; border-radius: 1.4mm; padding: 1.4mm 1.8mm; margin: 1.4mm 0; }
+  .box.gray { background: #eee; border-color: #eee; }
+  .alert { display: grid; grid-template-columns: 5mm 1fr; gap: 1.4mm; align-items: start; }
+  .alert .ttl { font-weight: 800; letter-spacing: .04em; font-size: 6.6pt; }
+  .tag { display: inline-block; font-weight: 800; font-size: 5.6pt; letter-spacing: .04em; padding: .1mm 1mm; border-radius: .6mm; margin-right: .8mm; }
+  .tag.w { background: #111; color: #fff; }
+  .tag.c { border: .25mm solid #111; }
+  ul.safety { list-style: none; margin-left: 0; }
+  ul.safety li { position: relative; padding-left: 2.6mm; }
+  ul.safety li::before { content: ""; position: absolute; left: .3mm; top: 1.1mm; width: 1.1mm; height: 1.1mm; background: #111; transform: rotate(45deg); }
+
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 1.6mm; font-size: 6.1pt; }
+  th, td { border: .2mm solid #555; padding: .7mm 1.1mm; vertical-align: top; text-align: left; }
+  th { background: #111; color: #fff; font-weight: 700; border-color: #111; }
+  td.l { font-weight: 600; background: #f0f0f0; width: 38%; }
+  table.trouble td:first-child { font-weight: 600; width: 27%; background: #f0f0f0; }
+  table.trouble td:nth-child(2) { width: 34%; }
+
+  figure { margin: 1mm 0 1.6mm; }
+  figure svg, figure img { display: block; width: 100%; height: auto; }
+  figcaption { font-size: 5.4pt; color: #555; text-align: center; margin-top: .6mm; }
+
+  /* ---------- Cover ---------- */
+  .cover { padding: 0; display: flex; flex-direction: column; }
+  .cover .top { height: 15mm; background: #111; position: relative; }
+  .cover .top svg { position: absolute; left: 0; bottom: -6mm; width: 100%; height: 12mm; }
+  .cover .logo { width: 17mm; margin: 6mm auto 0; display: block; }
+  .cover .img { width: 50mm; margin: 1mm auto 0; display: block; }
+  .cover .title { text-align: center; margin-top: 1mm; }
+  .cover .title .t1 { font-size: 11.5pt; font-weight: 800; letter-spacing: .02em; line-height: 1.1; }
+  .cover .title .t2 { font-size: 7.4pt; font-weight: 500; color: #444; margin-top: .6mm; letter-spacing: .12em; }
+  .cover .meta { margin: 2.2mm auto 0; font-size: 6.4pt; text-align: center; line-height: 1.5; }
+  .cover .bottom { margin-top: auto; background: #111; color: #fff; text-align: center; padding: 3mm 4mm 3.2mm; }
+  .cover .bottom .b1 { font-size: 9.6pt; font-weight: 800; letter-spacing: .05em; }
+  .cover .bottom .b2 { font-size: 5.8pt; opacity: .85; margin-top: .8mm; }
+  .cover .lang { position: absolute; top: 3mm; right: 4mm; color: #fff; font-size: 5.4pt; border: .25mm solid #fff; border-radius: .8mm; padding: .2mm 1mm; }
+
+  /* ---------- TOC ---------- */
+  .toc { list-style: none; margin: 0; }
+  .toc li { display: flex; gap: 1mm; margin: 0 0 .9mm; text-align: left; }
+  .toc li .d { flex: 1; border-bottom: .25mm dotted #888; transform: translateY(-1mm); }
+  .toc li .no { width: 4mm; font-weight: 700; }
+
+  /* ---------- Kartu layanan purna jual ---------- */
+  .card-title { display:flex; align-items:center; justify-content:space-between; border-bottom:.4mm solid #111; padding-bottom:1mm; margin-bottom:1.6mm; }
+  .card-title span { font-size:10pt; font-weight:800; }
+  .card-title img { height:7mm; }
+  .sheet { border:.3mm solid #111; border-radius:1.4mm; padding:1.6mm 2mm 1.8mm; }
+  .sheet .st { font-weight:800; font-size:7pt; margin-bottom:1.3mm; }
+  .field { display:grid; grid-template-columns:22mm 1fr; align-items:end; margin-bottom:1.05mm; font-size:5.9pt; }
+  .field > span:first-child { font-weight:600; }
+  .field .v { border-bottom:.2mm dotted #333; min-height:3.2mm; font-weight:600; padding-left:.6mm; }
+  .stamp { display:grid; grid-template-columns:1fr 1fr; gap:2mm; margin-top:1.4mm; }
+  .stamp div { border:.2mm solid #777; height:9mm; border-radius:1mm; font-size:4.8pt; color:#555; padding:.5mm .8mm; }
+  .cut { font-size:5.4pt; color:#666; text-align:center; margin:1.6mm 0; white-space:nowrap; overflow:hidden; }
+  .cut-v { position:absolute; left:.6mm; top:0; bottom:0; border-left:.3mm dashed #999; font-size:7pt; color:#666; }
+  .cut-v { width:0; display:flex; align-items:center; }
+  .terms { font-size:6.1pt; }
+  .terms h3 { font-size:6.6pt; }
+  .terms li { margin-bottom:.45mm; }
+  .foot-logo { position:absolute; bottom:3.5mm; left:6mm; right:6mm; display:flex; align-items:center; gap:2mm; border-top:.25mm solid #ccc; padding-top:1mm; font-size:5pt; color:#666; }
+  .foot-logo img { height:6mm; }
+
+  /* ---------- Info purna jual ---------- */
+  .info .blk { border-top:.3mm solid #111; padding-top:1.2mm; margin-bottom:2.2mm; font-size:6.3pt; }
+  .info .blk .lbl { font-size:5.3pt; letter-spacing:.08em; font-weight:700; color:#555; text-transform:uppercase; margin-bottom:.4mm; }
+  .marks { display:flex; gap:2mm; align-items:center; margin-top:1mm; }
+  .marks .ph-box { border:.3mm dashed #999; border-radius:1mm; width:15mm; height:11mm; font-size:4.6pt; color:#888; display:grid; place-items:center; text-align:center; padding:.5mm; }
+</style>
+</head>
+<body>
+
+<!-- ======================= 1. COVER ======================= -->
+<section class="page cover">
+  <div class="top">
+    <span class="lang">BAHASA INDONESIA</span>
+    <svg viewBox="0 0 300 40" preserveAspectRatio="none"><path d="M0,0 L300,0 L300,8 C220,40 120,2 0,26 Z" fill="#111"/><path d="M0,30 C120,6 220,44 300,14" stroke="#9a9a9a" stroke-width="3" fill="none"/></svg>
+  </div>
+  <img class="logo" src="assets/logo-finito.png" alt="Finito">
+  <img class="img" src="assets/produk.jpg" alt="Finito Mini Rice Cooker">
+  <div class="title">
+    <div class="t1">PENANAK NASI MINI<br>MULTIFUNGSI</div>
+    <div class="t2">MINI RICE COOKER</div>
+  </div>
+  <div class="meta">
+    Model: <span class="ph">RC-___</span><br>
+    220 V~ 50 Hz &nbsp;•&nbsp; <span class="ph">___</span> W &nbsp;•&nbsp; <span class="ph">___</span> L
+  </div>
+  <div class="bottom">
+    <div class="b1">BUKU PETUNJUK PENGGUNAAN</div>
+    <div class="b2">&amp; KARTU GARANSI &nbsp;|&nbsp; Bacalah sebelum menggunakan produk dan simpan buku ini.</div>
+  </div>
+</section>
+
+<!-- ======================= 2. PENGANTAR + ISI ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Kata Pengantar</span></div>
+  <h2 style="margin-top:0">Kepada Pelanggan yang Terhormat,</h2>
+  <p>Terima kasih telah memilih <b>Penanak Nasi Mini Multifungsi Finito</b>. Produk ini dirancang untuk memasak nasi, bubur, hidangan berkuah (<i>hot pot</i>), dan menghangatkan makanan dengan praktis.</p>
+  <p>Agar produk dapat bekerja secara optimal, aman, dan tahan lama, <b>bacalah buku petunjuk ini dengan saksama sebelum menggunakan</b> dan simpanlah untuk keperluan di kemudian hari. Apabila produk berpindah tangan, sertakan buku petunjuk ini.</p>
+  <div class="box gray small">Gambar dalam buku ini hanya sebagai ilustrasi; produk yang sebenarnya dapat sedikit berbeda. Spesifikasi dapat berubah sewaktu-waktu tanpa pemberitahuan untuk peningkatan mutu produk.</div>
+
+  <h2>Daftar Isi</h2>
+  <ul class="toc">
+    <li><span class="no">1</span>Petunjuk Keselamatan Penting<span class="d"></span>3</li>
+    <li><span class="no">2</span>Nama Bagian &amp; Kelengkapan<span class="d"></span>5</li>
+    <li><span class="no">3</span>Spesifikasi Teknis<span class="d"></span>6</li>
+    <li><span class="no">4</span>Panel Kontrol &amp; Fungsi<span class="d"></span>7</li>
+    <li><span class="no">5</span>Sebelum Penggunaan Pertama<span class="d"></span>8</li>
+    <li><span class="no">6</span>Cara Penggunaan<span class="d"></span>8</li>
+    <li><span class="no">7</span>Pembersihan &amp; Perawatan<span class="d"></span>11</li>
+    <li><span class="no">8</span>Pemecahan Masalah<span class="d"></span>12</li>
+    <li><span class="no">9</span>Diagram Rangkaian &amp; Lingkungan<span class="d"></span>13</li>
+    <li><span class="no">10</span>Layanan Purna Jual<span class="d"></span>14</li>
+    <li><span class="no">11</span>Kartu Layanan Purna Jual<span class="d"></span>15</li>
+    <li><span class="no">12</span>Ketentuan Layanan Purna Jual<span class="d"></span>16</li>
+  </ul>
+  <div class="folio"><b>2</b></div>
+</section>
+
+<!-- ======================= 3. KESELAMATAN (1) ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Keselamatan</span></div>
+  <h1 class="sec"><span class="n">1</span>Petunjuk Keselamatan Penting</h1>
+  <p class="small">Patuhi petunjuk berikut untuk mencegah sengatan listrik, kebakaran, luka bakar, cedera, dan kerusakan produk.</p>
+  <table style="font-size:5.8pt">
+    <tr><td style="width:22%"><span class="tag w">PERINGATAN</span></td><td>Dapat menyebabkan cedera serius atau kematian bila diabaikan.</td></tr>
+    <tr><td><span class="tag c">PERHATIAN</span></td><td>Dapat menyebabkan cedera ringan atau kerusakan produk/benda di sekitar.</td></tr>
+  </table>
+
+  <div class="alert"><svg viewBox="0 0 24 22"><path d="M12 1 L23 21 H1 Z" fill="#111"/><rect x="11" y="7.5" width="2" height="7.5" fill="#fff"/><rect x="11" y="16.5" width="2" height="2" fill="#fff"/></svg>
+  <div><div class="ttl">PERINGATAN</div>
+  <ul class="safety">
+    <li>Pastikan tegangan listrik di rumah sesuai dengan yang tertera pada label produk (<b>220 V~ 50 Hz</b>). Gunakan stopkontak tersendiri yang dilengkapi <b>arde (grounding)</b> dengan baik.</li>
+    <li><b>Jangan merendam</b> badan utama, kabel, atau steker ke dalam air atau cairan lain, dan jangan menyiram badan utama dengan air mengalir.</li>
+    <li>Jangan menyentuh steker atau mengoperasikan produk dengan tangan basah.</li>
+    <li>Jika kabel daya rusak, kabel tersebut <b>harus diganti oleh pusat servis resmi</b> atau orang yang berkualifikasi untuk menghindari bahaya. Jangan gunakan produk bila kabel, steker, atau badan produk rusak.</li>
+    <li>Jangan membongkar, memperbaiki, atau memodifikasi produk sendiri.</li>
+    <li>Produk ini dapat digunakan oleh anak berusia 8 tahun ke atas dan orang dengan keterbatasan fisik, sensorik, atau mental, atau yang kurang pengalaman dan pengetahuan, <b>hanya jika diawasi</b> atau telah diberi petunjuk penggunaan yang aman dan memahami bahayanya. Anak-anak tidak boleh bermain dengan produk. Pembersihan dan perawatan tidak boleh dilakukan oleh anak-anak tanpa pengawasan.</li>
+    <li>Jauhkan produk dan kabelnya dari jangkauan anak di bawah 8 tahun.</li>
+  </ul></div></div>
+  <div class="folio"><b>3</b></div>
+</section>
+
+<!-- ======================= 4. KESELAMATAN (2) ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Keselamatan</span></div>
+  <div class="alert"><svg viewBox="0 0 24 22"><path d="M12 1 L23 21 H1 Z" fill="#111"/><rect x="11" y="7.5" width="2" height="7.5" fill="#fff"/><rect x="11" y="16.5" width="2" height="2" fill="#fff"/></svg>
+  <div><div class="ttl">PERINGATAN (lanjutan)</div>
+  <ul class="safety">
+    <li><b>Permukaan menjadi panas</b> selama dan sesaat setelah digunakan. Jangan menyentuh tutup, panci dalam, dan pelat pemanas; gunakan pegangan.</li>
+    <li><b>Uap panas</b> keluar dari lubang uap. Jangan mendekatkan wajah atau tangan, dan jangan menutup lubang uap dengan kain atau benda apa pun.</li>
+    <li>Jangan memindahkan produk saat sedang bekerja atau berisi makanan/cairan panas.</li>
+    <li>Produk ini tidak dimaksudkan untuk dioperasikan dengan pengatur waktu (<i>timer</i>) eksternal atau sistem kendali jarak jauh terpisah.</li>
+  </ul></div></div>
+
+  <div class="alert" style="margin-top:1.4mm"><svg viewBox="0 0 24 22"><path d="M12 1.5 L22.5 20.5 H1.5 Z" fill="none" stroke="#111" stroke-width="2"/><rect x="11" y="7.5" width="2" height="7" fill="#111"/><rect x="11" y="16" width="2" height="2" fill="#111"/></svg>
+  <div><div class="ttl">PERHATIAN</div>
+  <ul class="safety">
+    <li>Hanya untuk penggunaan rumah tangga di dalam ruangan. Jangan digunakan di luar ruangan atau untuk keperluan komersial.</li>
+    <li>Letakkan produk di permukaan yang <b>datar, kering, stabil, dan tahan panas</b>, minimal 10 cm dari dinding, jauh dari kompor, sumber api, dan benda mudah terbakar, serta tidak di bawah lemari gantung.</li>
+    <li>Jangan menyalakan produk tanpa panci dalam atau dengan panci dalam kosong. Gunakan hanya panci dalam bawaan produk.</li>
+    <li>Isi panci <b>tidak boleh melebihi garis MAX</b> agar tidak meluap.</li>
+    <li>Jangan menggunakan panci dalam di atas kompor gas, kompor listrik, atau <i>microwave</i>.</li>
+    <li>Jangan memasak bahan yang bersifat sangat asam atau basa terlalu lama, dan jangan menggunakan produk di lingkungan bergas korosif atau sangat lembap.</li>
+    <li>Cabut steker setelah dipakai dan sebelum membersihkan. Jangan berbagi stopkontak dengan alat berdaya besar. <b>Cabut dengan memegang stekernya</b>, bukan menarik kabelnya.</li>
+  </ul></div></div>
+  <div class="folio"><b>4</b></div>
+</section>
+
+<!-- ======================= 5. NAMA BAGIAN ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Nama Bagian</span></div>
+  <h1 class="sec"><span class="n">2</span>Nama Bagian &amp; Kelengkapan</h1>
+  <figure>
+    <svg viewBox="0 0 1200 820" font-family="Inter, sans-serif" font-size="34" font-weight="600">
+      <image href="assets/produk.jpg" x="200" y="10" width="800" height="800"/>
+      <g stroke="#111" stroke-width="3" fill="#111">
+        <!-- 1 knob -->  <line x1="640" y1="60"  x2="1010" y2="60"/><circle cx="640" cy="60" r="7"/>
+        <!-- 2 lid -->   <line x1="840" y1="170" x2="1010" y2="170"/><circle cx="840" cy="170" r="7"/>
+        <!-- 3 vent -->  <line x1="430" y1="186" x2="185" y2="186"/><circle cx="430" cy="186" r="7"/>
+        <!-- 4 body -->  <line x1="360" y1="470" x2="185" y2="470"/><circle cx="360" cy="470" r="7"/>
+        <!-- 5 panel --> <line x1="480" y1="640" x2="185" y2="640"/><circle cx="480" cy="640" r="7"/>
+        <!-- 6 base -->  <line x1="830" y1="760" x2="1010" y2="760"/><circle cx="830" cy="760" r="7"/>
+      </g>
+      <g>
+        <text x="1020" y="72">① Pegangan</text><text x="1020" y="108">tutup</text>
+        <text x="1020" y="182">② Tutup</text>
+        <text x="175" y="176" text-anchor="end">③ Lubang</text><text x="175" y="212" text-anchor="end">uap</text>
+        <text x="175" y="460" text-anchor="end">④ Badan</text><text x="175" y="496" text-anchor="end">utama</text>
+        <text x="175" y="630" text-anchor="end">⑤ Panel</text><text x="175" y="666" text-anchor="end">kontrol</text>
+        <text x="1020" y="772">⑥ Dasar</text>
+      </g>
+    </svg>
+  </figure>
+  <h3>Bagian di dalam / tidak terlihat pada gambar</h3>
+  <ol start="7" style="margin-left:4mm">
+    <li><b>Panci dalam</b> berlapis anti lengket, dengan garis takaran air dan garis <b>MAX</b>.</li>
+    <li><b>Pelat pemanas</b> di dasar badan utama (tempat panci dalam diletakkan).</li>
+    <li><b>Kabel daya &amp; steker</b>.</li>
+  </ol>
+  <h3>Kelengkapan dalam kemasan</h3>
+  <p class="small" style="text-align:left">Unit utama dengan tutup &nbsp;•&nbsp; Panci dalam &nbsp;•&nbsp; <span class="ph">aksesori lain, mis. sendok nasi / gelas takar</span> &nbsp;•&nbsp; Buku petunjuk &amp; kartu garansi.<br>Periksa kelengkapan segera setelah membuka kemasan.</p>
+  <div class="folio"><b>5</b></div>
+</section>
+
+<!-- ======================= 6. SPESIFIKASI ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Spesifikasi</span></div>
+  <h1 class="sec"><span class="n">3</span>Spesifikasi Teknis</h1>
+  <table>
+    <tr><td class="l">Nama produk</td><td>Penanak Nasi Mini Multifungsi (Mini Rice Cooker)</td></tr>
+    <tr><td class="l">Merek</td><td>Finito</td></tr>
+    <tr><td class="l">Model / Tipe</td><td><span class="ph">RC-___</span></td></tr>
+    <tr><td class="l">Tegangan / Frekuensi</td><td>220 V~ / 50 Hz</td></tr>
+    <tr><td class="l">Daya nominal</td><td><span class="ph">___</span> W</td></tr>
+    <tr><td class="l">Kapasitas panci</td><td><span class="ph">___</span> L (maks. <span class="ph">__</span> gelas takar beras)</td></tr>
+    <tr><td class="l">Fungsi</td><td>Cook Rice, Cook Porridge, Hot Pot, Keep Warm</td></tr>
+    <tr><td class="l">Panci dalam</td><td>Lapisan anti lengket</td></tr>
+    <tr><td class="l">Pengaman</td><td>Pengaman suhu berlebih &amp; sekring termal</td></tr>
+    <tr><td class="l">Kelas proteksi</td><td>Kelas I (wajib arde/<i>grounding</i>)</td></tr>
+    <tr><td class="l">Dimensi (P × L × T)</td><td><span class="ph">___ × ___ × ___</span> mm</td></tr>
+    <tr><td class="l">Berat bersih</td><td><span class="ph">___</span> kg</td></tr>
+    <tr><td class="l">Negara asal</td><td>China</td></tr>
+  </table>
+  <h2>Fitur Utama</h2>
+  <ul>
+    <li>Empat fungsi dalam satu alat: memasak nasi, bubur, hidangan berkuah (<i>hot pot</i>), dan menjaga makanan tetap hangat.</li>
+    <li>Pengoperasian mudah dengan satu tombol <b>SELECT/STOP</b>.</li>
+    <li>Otomatis beralih ke mode hangat setelah nasi matang.</li>
+    <li>Pelindung suhu berlebih: pemanasan otomatis terputus bila suhu terlalu tinggi (±170 °C) dan aktif kembali setelah suhu turun (±140 °C).</li>
+    <li>Ukuran ringkas, cocok untuk 1–2 orang, kos, kantor, dan perjalanan.</li>
+  </ul>
+  <div class="folio"><b>6</b></div>
+</section>
+
+<!-- ======================= 7. PANEL KONTROL ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Panel Kontrol</span></div>
+  <h1 class="sec"><span class="n">4</span>Panel Kontrol &amp; Fungsi</h1>
+  <figure>
+    <svg viewBox="0 0 520 150" font-family="Inter, sans-serif" font-weight="700" text-anchor="middle">
+      <rect x="2" y="2" width="516" height="110" rx="16" fill="#f1f1f1" stroke="#999" stroke-width="2"/>
+      <g font-size="17">
+        <text x="55" y="50">COOK</text><text x="55" y="72">RICE</text>
+        <text x="152" y="50">COOK</text><text x="152" y="72">PORRIDGE</text>
+        <circle cx="260" cy="57" r="44" fill="none" stroke="#111" stroke-width="2.5"/>
+        <text x="260" y="51" font-size="19">SELECT</text><line x1="226" y1="58" x2="294" y2="58" stroke="#111" stroke-width="2.5"/><text x="260" y="78" font-size="19">STOP</text>
+        <text x="365" y="50">HOT</text><text x="365" y="72">POT</text>
+        <text x="460" y="50">KEEP</text><text x="460" y="72">WARM</text>
+      </g>
+      <g font-size="18" font-weight="700">
+        <circle cx="55" cy="132" r="13" fill="#111"/><text x="55" y="138" fill="#fff">1</text>
+        <circle cx="152" cy="132" r="13" fill="#111"/><text x="152" y="138" fill="#fff">2</text>
+        <circle cx="260" cy="132" r="13" fill="#111"/><text x="260" y="138" fill="#fff">3</text>
+        <circle cx="365" cy="132" r="13" fill="#111"/><text x="365" y="138" fill="#fff">4</text>
+        <circle cx="460" cy="132" r="13" fill="#111"/><text x="460" y="138" fill="#fff">5</text>
+      </g>
+    </svg>
+  </figure>
+  <table>
+    <tr><th style="width:6%">No</th><th style="width:30%">Tombol / Indikator</th><th>Fungsi &amp; kegunaan</th></tr>
+    <tr><td>1</td><td><b>COOK RICE</b><br><span class="small">Masak Nasi</span></td><td>Memasak nasi putih. Setelah matang, otomatis beralih ke <b>KEEP WARM</b>.</td></tr>
+    <tr><td>2</td><td><b>COOK PORRIDGE</b><br><span class="small">Masak Bubur</span></td><td>Memasak bubur nasi, bubur kacang hijau, atau oatmeal.</td></tr>
+    <tr><td>3</td><td><b>SELECT / STOP</b><br><span class="small">Pilih / Berhenti</span></td><td>Tekan berulang untuk memilih fungsi. Tekan dan tahan untuk menghentikan proses dan kembali ke posisi siaga.</td></tr>
+    <tr><td>4</td><td><b>HOT POT</b><br><span class="small">Rebus / Kuah</span></td><td>Pemanasan terus-menerus untuk merebus mi, sup, sayur, telur, atau hidangan berkuah. Dihentikan secara manual.</td></tr>
+    <tr><td>5</td><td><b>KEEP WARM</b><br><span class="small">Jaga Hangat</span></td><td>Menjaga makanan yang sudah matang tetap hangat.</td></tr>
+  </table>
+  <p class="small">Indikator fungsi yang menyala menunjukkan mode yang sedang aktif.</p>
+  <div class="folio"><b>7</b></div>
+</section>
+
+<!-- ======================= 8. SEBELUM PAKAI + NASI ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Persiapan &amp; Cara Penggunaan</span></div>
+  <h1 class="sec"><span class="n">5</span>Sebelum Penggunaan Pertama</h1>
+  <ol class="steps">
+    <li>Lepaskan semua bahan kemasan, stiker pelindung, dan label sementara.</li>
+    <li>Cuci panci dalam dan tutup dengan air hangat, sabun cuci piring, dan spons/kain lembut; bilas dan keringkan. Lap badan utama dengan kain lembap lalu keringkan.</li>
+    <li>Disarankan mendidihkan air ±½ panci dengan fungsi <b>HOT POT</b> selama ±10 menit, lalu buang airnya, untuk menghilangkan bau baru.</li>
+  </ol>
+  <h1 class="sec" style="margin-top:2.6mm"><span class="n">6</span>Cara Penggunaan</h1>
+  <h2 style="margin-top:0">6.1 Memasak Nasi (COOK RICE)</h2>
+  <ol class="steps">
+    <li>Takar beras, lalu cuci di wadah terpisah sampai air bilasan cukup jernih. <b>Jangan mencuci beras langsung di panci dalam</b> agar lapisan anti lengket tidak tergores dan panci tidak berubah bentuk.</li>
+    <li>Masukkan beras ke panci dalam dan tambahkan air sesuai tabel takaran (halaman 9) atau garis takaran pada panci. Ratakan permukaan beras.</li>
+    <li>Lap bagian luar dan dasar panci dalam hingga kering. Pastikan <b>tidak ada butiran nasi atau kotoran</b> di pelat pemanas maupun dasar panci.</li>
+    <li>Letakkan panci dalam pada badan utama, lalu <b>putar sedikit ke kiri dan ke kanan</b> agar menempel sempurna pada pelat pemanas. Pasang tutup.</li>
+  </ol>
+  <div class="folio"><b>8</b></div>
+</section>
+
+<!-- ======================= 9. NASI lanjut + TABEL ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Cara Penggunaan</span></div>
+  <ol class="steps" style="counter-reset: s 4">
+    <li>Hubungkan steker ke stopkontak. Tekan <span class="key">SELECT/STOP</span> berulang kali hingga indikator <b>COOK RICE</b> menyala. Proses memasak dimulai otomatis setelah beberapa detik.</li>
+    <li>Setelah nasi matang, produk otomatis beralih ke <b>KEEP WARM</b>. Untuk 1–2 gelas takar beras, waktu memasak ±<span class="ph">__</span> menit.</li>
+    <li>Biarkan nasi tetap tertutup ±10 menit agar uap meresap dan nasi lebih pulen, lalu aduk perlahan dengan sendok nasi plastik/kayu.</li>
+    <li>Setelah selesai, tekan dan tahan <span class="key">SELECT/STOP</span> lalu cabut steker.</li>
+  </ol>
+  <h3>Tabel takaran air (panduan)</h3>
+  <table>
+    <tr><th>Jenis masakan</th><th>Beras</th><th>Air</th></tr>
+    <tr><td>Nasi putih (pulen)</td><td>1 gelas takar</td><td>1¼ – 1½ gelas takar</td></tr>
+    <tr><td>Nasi putih (pera)</td><td>1 gelas takar</td><td>1 – 1¼ gelas takar</td></tr>
+    <tr><td>Beras merah / cokelat</td><td>1 gelas takar</td><td>1¾ – 2 gelas takar</td></tr>
+    <tr><td>Bubur kental</td><td>½ gelas takar</td><td>3 – 4 gelas takar</td></tr>
+    <tr><td>Bubur encer</td><td>½ gelas takar</td><td>4 – 5 gelas takar</td></tr>
+  </table>
+  <p class="small">Jumlah air dapat disesuaikan dengan jenis beras dan selera. Gunakan gelas takar yang sama untuk beras dan air. Isi panci (beras + air) <b>tidak boleh melebihi garis MAX</b>.</p>
+  <div class="box"><b>Tips:</b> Merendam beras 15–30 menit sebelum dimasak membuat nasi lebih pulen. Jangan membuka tutup selama proses memasak agar panas dan uap tidak hilang.</div>
+  <div class="folio"><b>9</b></div>
+</section>
+
+<!-- ======================= 10. BUBUR / HOT POT / WARM ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Cara Penggunaan</span></div>
+  <h2 style="margin-top:0">6.2 Memasak Bubur (COOK PORRIDGE)</h2>
+  <ol class="steps">
+    <li>Masukkan beras yang sudah dicuci dan air sesuai tabel (halaman 9). Jangan melebihi garis MAX karena bubur mudah meluap.</li>
+    <li>Pasang panci dalam dan tutup, hubungkan steker, lalu tekan <span class="key">SELECT/STOP</span> hingga indikator <b>COOK PORRIDGE</b> menyala.</li>
+    <li>Setelah selesai, produk beralih ke <b>KEEP WARM</b>. Aduk bubur sebelum disajikan.</li>
+  </ol>
+  <h2>6.3 Merebus / Hidangan Berkuah (HOT POT)</h2>
+  <ol class="steps">
+    <li>Masukkan air/kuah dan bahan makanan ke panci dalam (maksimal sampai garis MAX).</li>
+    <li>Tekan <span class="key">SELECT/STOP</span> hingga indikator <b>HOT POT</b> menyala. Produk memanaskan terus-menerus.</li>
+    <li>Fungsi ini <b>tidak berhenti otomatis</b>. Awasi selama memasak dan hentikan secara manual setelah makanan matang. Jangan biarkan air habis.</li>
+  </ol>
+  <h2>6.4 Menjaga Hangat (KEEP WARM)</h2>
+  <p>Tekan <span class="key">SELECT/STOP</span> hingga indikator <b>KEEP WARM</b> menyala untuk menghangatkan makanan yang sudah matang. Disarankan tidak menghangatkan nasi lebih dari <b>6 jam</b> agar rasa dan warnanya tidak berubah.</p>
+  <h2>6.5 Menghentikan Proses</h2>
+  <p>Tekan dan tahan <span class="key">SELECT/STOP</span> kapan saja untuk menghentikan fungsi yang sedang berjalan; semua indikator mati / kembali siaga. <b>Cabut steker</b> bila produk tidak digunakan lagi.</p>
+  <div class="box small"><b>Catatan:</b> Bila produk mati sendiri saat memasak (misalnya karena air habis), pengaman suhu bekerja. Cabut steker, biarkan dingin, periksa isi panci, lalu gunakan kembali.</div>
+  <div class="folio"><b>10</b></div>
+</section>
+
+<!-- ======================= 11. PEMBERSIHAN ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Pembersihan &amp; Perawatan</span></div>
+  <h1 class="sec"><span class="n">7</span>Pembersihan &amp; Perawatan</h1>
+  <div class="box" style="margin-top:0"><b>Selalu cabut steker dan tunggu hingga produk dingin sebelum membersihkan.</b></div>
+  <ol class="steps">
+    <li><b>Panci dalam &amp; tutup:</b> cuci dengan air hangat, sabun cuci piring, dan spons/kain lembut. Jangan gunakan sabut/kawat baja, sikat kasar, atau benda tajam yang dapat merusak lapisan anti lengket.</li>
+    <li><b>Badan utama:</b> lap dengan kain lembap yang diperas, lalu keringkan dengan kain kering. <b>Jangan merendam atau menyiram</b> badan utama dengan air.</li>
+    <li><b>Pelat pemanas:</b> bersihkan butiran nasi atau kerak yang menempel dengan kain lembap/amplas halus secara perlahan, sehingga pelat dapat bersentuhan penuh dengan dasar panci.</li>
+    <li><b>Lubang uap &amp; tutup:</b> bersihkan sisa uap/air setelah digunakan agar tidak berbau.</li>
+    <li><b>Kerak putih (mineral air)</b> pada dasar panci: rendam dengan campuran air dan cuka putih, hangatkan sebentar dengan fungsi HOT POT, lalu bilas bersih.</li>
+    <li>Jangan menyimpan sisa makanan yang mengandung garam atau cuka terlalu lama di panci dalam karena dapat menimbulkan korosi.</li>
+    <li>Pastikan semua bagian <b>benar-benar kering</b> sebelum dirakit dan digunakan kembali.</li>
+  </ol>
+  <h3>Penyimpanan</h3>
+  <p>Simpan produk di tempat yang kering dan bersih. Jangan melilitkan kabel terlalu kencang di sekitar badan produk. Jangan meletakkan benda berat di atasnya.</p>
+  <div class="folio"><b>11</b></div>
+</section>
+
+<!-- ======================= 12. TROUBLESHOOTING ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Pemecahan Masalah</span></div>
+  <h1 class="sec"><span class="n">8</span>Pemecahan Masalah</h1>
+  <table class="trouble" style="font-size:5.7pt">
+    <tr><th>Masalah</th><th>Kemungkinan penyebab</th><th>Solusi</th></tr>
+    <tr><td>Produk tidak menyala / indikator mati</td><td>Steker tidak terpasang baik; tidak ada aliran listrik; sekring termal putus.</td><td>Periksa steker &amp; stopkontak. Jika tetap mati, hubungi pusat servis.</td></tr>
+    <tr><td>Nasi keras / kurang matang</td><td>Air kurang; panci tidak menempel pada pelat pemanas; ada kotoran di pelat.</td><td>Tambah air; bersihkan pelat; putar panci agar menempel sempurna.</td></tr>
+    <tr><td>Nasi terlalu lembek</td><td>Air terlalu banyak.</td><td>Kurangi air sesuai tabel takaran.</td></tr>
+    <tr><td>Nasi gosong / kerak berlebih</td><td>Air kurang; terlalu lama di KEEP WARM; panci kotor atau berubah bentuk.</td><td>Sesuaikan air; jangan menghangatkan &gt; 6 jam; bersihkan/ganti panci.</td></tr>
+    <tr><td>Air atau bubur meluap</td><td>Isi melebihi garis MAX; beras terlalu banyak.</td><td>Kurangi isi panci hingga di bawah garis MAX.</td></tr>
+    <tr><td>Produk mati sendiri saat memasak</td><td>Pengaman suhu bekerja (air habis/masak kering).</td><td>Cabut steker, tunggu dingin, tambahkan air, lalu nyalakan kembali.</td></tr>
+    <tr><td>Asap / bau saat pertama dipakai</td><td>Sisa pelumas produksi dan kelembapan.</td><td>Normal; akan hilang setelah beberapa kali pemakaian.</td></tr>
+    <tr><td>Bintik putih di dasar panci</td><td>Endapan mineral dari air.</td><td>Bersihkan dengan cuka putih (lihat bab 7).</td></tr>
+    <tr><td>Terasa kesetrum / bau terbakar</td><td>Kerusakan kelistrikan atau arde tidak baik.</td><td><b>Hentikan pemakaian, cabut steker</b>, hubungi pusat servis.</td></tr>
+  </table>
+  <p class="small">Jika masalah tidak teratasi, jangan membongkar produk. Hubungi layanan purna jual Finito (lihat halaman 14).</p>
+  <div class="folio"><b>12</b></div>
+</section>
+
+<!-- ======================= 13. DIAGRAM + LINGKUNGAN ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Diagram Rangkaian</span></div>
+  <h1 class="sec"><span class="n">9</span>Diagram Rangkaian</h1>
+  <figure>
+    <svg viewBox="0 0 520 300" font-family="Inter, sans-serif" font-size="15" fill="none" stroke="#111" stroke-width="2.2">
+      <!-- L line -->
+      <text x="6" y="66" fill="#111" stroke="none" font-weight="700">L</text>
+      <polyline points="22,60 110,60"/>
+      <rect x="110" y="52" width="36" height="16" fill="#fff"/>
+      <text x="128" y="42" fill="#111" stroke="none" text-anchor="middle">Sekring termal</text>
+      <line x1="146" y1="60" x2="182" y2="60"/>
+      <!-- switch -->
+      <circle cx="190" cy="60" r="8" fill="#fff"/>
+      <line x1="197" y1="56" x2="236" y2="30"/>
+      <line x1="236" y1="30" x2="300" y2="30"/>
+      <text x="246" y="22" fill="#111" stroke="none">Cepat</text>
+      <line x1="198" y1="64" x2="236" y2="88"/>
+      <rect x="236" y="80" width="30" height="16" fill="#fff"/>
+      <line x1="266" y1="88" x2="300" y2="88"/>
+      <text x="236" y="116" fill="#111" stroke="none" font-size="13">Lambat</text>
+      <text x="246" y="64" fill="#111" stroke="none" font-size="13">Mati</text>
+      <line x1="300" y1="30" x2="300" y2="88"/>
+      <line x1="300" y1="60" x2="470" y2="60"/>
+      <!-- heater -->
+      <line x1="470" y1="60" x2="470" y2="120"/>
+      <polyline points="470,120 482,130 458,144 482,158 458,172 482,186 458,200 470,210"/>
+      <line x1="470" y1="210" x2="470" y2="250"/>
+      <text x="492" y="172" fill="#111" stroke="none" transform="rotate(90 492 172)" text-anchor="middle">Elemen pemanas</text>
+      <!-- lamp branch -->
+      <line x1="370" y1="60" x2="370" y2="118"/>
+      <rect x="362" y="118" width="16" height="30" fill="#fff"/>
+      <text x="386" y="138" fill="#111" stroke="none" font-size="13">Resistor</text>
+      <line x1="370" y1="148" x2="370" y2="172"/>
+      <circle cx="370" cy="186" r="14" fill="#fff"/><line x1="360" y1="176" x2="380" y2="196"/><line x1="380" y1="176" x2="360" y2="196"/>
+      <text x="350" y="191" fill="#111" stroke="none" text-anchor="end" font-size="13">Lampu indikator</text>
+      <line x1="370" y1="200" x2="370" y2="250"/>
+      <!-- bottom rail -->
+      <line x1="200" y1="250" x2="470" y2="250"/>
+      <line x1="22" y1="250" x2="140" y2="250"/>
+      <line x1="140" y1="250" x2="190" y2="232"/>
+      <circle cx="140" cy="250" r="3" fill="#111"/><circle cx="200" cy="250" r="3" fill="#111"/>
+      <text x="170" y="222" fill="#111" stroke="none" text-anchor="middle">Pengatur suhu</text>
+      <text x="6" y="256" fill="#111" stroke="none" font-weight="700">N</text>
+      <!-- ground -->
+      <line x1="22" y1="155" x2="80" y2="155"/>
+      <line x1="80" y1="143" x2="80" y2="167"/><line x1="86" y1="147" x2="86" y2="163"/><line x1="92" y1="151" x2="92" y2="159"/>
+      <text x="102" y="160" fill="#111" stroke="none">Arde (ke badan)</text>
+      <text x="6" y="292" fill="#111" stroke="none" font-size="14">Sumber daya 220 V~ 50 Hz</text>
+    </svg>
+    <figcaption>Diagram referensi rangkaian (sesuai data pabrikan)</figcaption>
+  </figure>
+
+  <h1 class="sec" style="margin-top:2mm"><span class="n">♻</span>Peduli Lingkungan</h1>
+  <p>Bahan kemasan dapat didaur ulang; pisahkan sesuai jenisnya. Produk listrik yang sudah tidak terpakai <b>jangan dibuang bersama sampah rumah tangga</b>. Serahkan ke tempat pengumpulan limbah elektronik sesuai peraturan setempat.</p>
+  <div class="folio"><b>13</b></div>
+</section>
+
+<!-- ======================= 14. INFO PURNA JUAL ======================= -->
+<section class="page">
+  <div class="runhead"><span>Finito Mini Rice Cooker</span><span>Layanan Purna Jual</span></div>
+  <h1 class="sec"><span class="n">10</span>Layanan Purna Jual</h1>
+  <p>Produk ini mendapat <b>jaminan layanan purna jual selama 1 (satu) tahun</b> sejak tanggal pembelian. Ketentuan lengkap tercantum pada halaman 16 (di balik Kartu Layanan Purna Jual).</p>
+  <div class="box gray small" style="margin-bottom:2mm"><b>Penting:</b> Minta toko mengisi dan menstempel <b>Kartu Layanan Purna Jual</b> (halaman 15) pada saat pembelian. Simpan <b>Lembar Konsumen</b> bersama nota/faktur pembelian dan kemasan produk.</div>
+  <div class="info">
+    <div class="blk"><div class="lbl">Diimpor &amp; didistribusikan oleh</div>
+      <b>PT. Cahaya Anugrah Primaniaga</b><br>
+      <span class="ph">Alamat lengkap ____________________</span><br>
+      <span class="ph">Kota, Kode Pos ________</span>
+    </div>
+    <div class="blk"><div class="lbl">Pusat layanan purna jual / service center</div>
+      <span class="ph">Alamat pusat servis ______________</span><br>
+      Telp/WhatsApp: <span class="ph">__________</span><br>
+      Email: <span class="ph">__________</span><br>
+      Jam layanan: <span class="ph">Senin–Jumat, __.__–__.__ WIB</span>
+    </div>
+    <div class="blk"><div class="lbl">Nomor pendaftaran petunjuk &amp; kartu garansi</div>
+      <span class="ph">No. ______________________</span>
+    </div>
+    <div class="marks">
+      <div class="ph-box">Tempat tanda SNI<br>(bila bersertifikat)</div>
+      <div class="small" style="flex:1">SPPT-SNI No.: <span class="ph">________</span><br>Kode produksi / batch: lihat label produk.<br><b>Buatan China • Made in China</b></div>
+    </div>
+  </div>
+  <div class="folio"><b>14</b></div>
+</section>
+
+<!-- ======================= 15. KARTU LAYANAN PURNA JUAL ======================= -->
+<section class="page">
+  <div class="card-title"><span>Kartu Layanan Purna Jual</span><img src="assets/logo-finito.png" alt="Finito"></div>
+  <div class="cut-v">✂</div>
+  <div class="sheet">
+    <div class="st">Lembar Layanan Purna Jual / Toko</div>
+    <div class="field"><span>Nama Konsumen</span><span class="v"></span></div>
+    <div class="field"><span>Alamat</span><span class="v"></span></div>
+    <div class="field"><span>No. Telp. / HP</span><span class="v"></span></div>
+    <div class="field"><span>Merk &amp; Tipe Barang</span><span class="v">Finito / <span class="ph">RC-___</span></span></div>
+    <div class="field"><span>No. Seri Barang</span><span class="v"></span></div>
+    <div class="field"><span>Nama Toko</span><span class="v"></span></div>
+    <div class="field"><span>Tanggal Pembelian</span><span class="v"></span></div>
+    <div class="stamp"><div>Stempel &amp; tanda tangan toko</div><div>Tanda tangan konsumen</div></div>
+  </div>
+  <div class="cut">✂ - - - - - - - - - - - - - - - gunting di sini - - - - - - - - - - - - - - -</div>
+  <div class="sheet">
+    <div class="st">Lembar Konsumen</div>
+    <div class="field"><span>Nama Konsumen</span><span class="v"></span></div>
+    <div class="field"><span>Alamat</span><span class="v"></span></div>
+    <div class="field"><span>No. Telp. / HP</span><span class="v"></span></div>
+    <div class="field"><span>Merk &amp; Tipe Barang</span><span class="v">Finito / <span class="ph">RC-___</span></span></div>
+    <div class="field"><span>No. Seri Barang</span><span class="v"></span></div>
+    <div class="field"><span>Nama Toko</span><span class="v"></span></div>
+    <div class="field"><span>Tanggal Pembelian</span><span class="v"></span></div>
+    <div class="stamp"><div>Stempel &amp; tanda tangan toko</div><div>Masa berlaku: 1 tahun sejak tanggal pembelian</div></div>
+  </div>
+  <div class="folio"><b>15</b></div>
+</section>
+
+<!-- ======================= 16. KETENTUAN (balik kartu / sampul belakang) ======================= -->
+<section class="page terms">
+  <div class="cut-v" style="left:auto;right:.6mm">✂</div>
+  <h3 style="margin-top:0">PERHATIAN :</h3>
+  <ul class="safety">
+    <li>Jaminan layanan purna jual berlaku selama <b>1 (satu) tahun</b> dari tanggal pembelian.</li>
+    <li>Jaminan layanan purna jual bebas biaya selama 1 tahun berlaku untuk penggantian/jasa perbaikan dan kerusakan suku cadang yang dijamin, yaitu <b>elemen pemanas, panel kontrol/PCB, pengatur suhu, sekring termal, dan kabel power</b>.</li>
+    <li>Jaminan hanya berlaku apabila <b>Lembar Konsumen</b> telah diisi lengkap serta dibubuhi tanda tangan dan stempel toko.</li>
+    <li>Berlaku untuk produk yang diedarkan oleh PT. Cahaya Anugrah Primaniaga di seluruh wilayah Indonesia.</li>
+    <li>Jaminan hanya berlaku untuk kerusakan akibat kesalahan pabrik/proses produksi, dengan kondisi segel pabrik pada barang masih utuh.</li>
+  </ul>
+  <h3>PROSEDUR KLAIM LAYANAN PURNA JUAL :</h3>
+  <ul class="safety">
+    <li>Konsumen datang ke pusat layanan purna jual / service center terdekat pada jam kerja dengan membawa <b>barang, Kartu Layanan Purna Jual (Lembar Konsumen), kemasan, dan nota/faktur pembelian</b>.</li>
+  </ul>
+  <h3>LAYANAN PURNA JUAL TIDAK BERLAKU BILA :</h3>
+  <ul class="safety">
+    <li>Masa berlaku jaminan layanan purna jual telah berakhir.</li>
+    <li>Konsumen tidak dapat menunjukkan kartu layanan purna jual, kemasan, dan nota/faktur pembelian.</li>
+    <li>Kerusakan pada casing/badan, tutup, pegangan, panci dalam (termasuk goresan lapisan anti lengket), dan aksesori lainnya.</li>
+    <li>Kerusakan karena kesalahan pemakaian yang tidak sesuai buku petunjuk, kesalahan perawatan, terjatuh, benturan, terendam/kemasukan air, atau bencana alam.</li>
+    <li>Nomor seri/model/tipe barang berbeda; kartu rusak, diubah, terdapat bekas hapusan, tidak diisi lengkap, atau tanpa stempel toko.</li>
+    <li>Segel pabrik rusak, atau produk/suku cadang/kabel power telah direparasi di tempat lain atau dimodifikasi.</li>
+    <li>Kerusakan akibat tegangan listrik yang tidak sesuai atau tidak stabil saat pemakaian.</li>
+  </ul>
+  <p class="small" style="margin-top:1.4mm">Perbaikan di luar masa atau cakupan jaminan tetap dilayani di pusat servis resmi dengan biaya suku cadang dan jasa yang berlaku.</p>
+  <div class="foot-logo"><img src="assets/logo-finito.png" alt="Finito"><span>Penanak Nasi Mini Multifungsi • Buatan China</span></div>
+</section>
+
+</body>
+</html>
