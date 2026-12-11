@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Buku Petunjuk Penggunaan – Finito Penanak Nasi Listrik Multi Fungsi RC-002</title>
+<style>
+  @page { size: 315mm 148mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #888; }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; color: #111; font-size: 6.8pt; line-height: 1.38;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 315mm; height: 148mm; background: #fff; position: relative; overflow: hidden;
+           display: grid; grid-template-columns: 105mm 105mm 105mm; page-break-after: always; break-after: page; }
+  @media screen { .sheet { margin: 6mm auto; box-shadow: 0 1mm 4mm rgba(0,0,0,.35); } }
+  .sheet::before, .sheet::after { content: ""; position: absolute; left: 0; right: 0; height: 5mm; background: #d4d4d4; z-index: 0; }
+  .sheet::before { top: 0; } .sheet::after { bottom: 0; }
+  .panel { position: relative; padding: 8mm 6.5mm 8mm; z-index: 1; overflow: hidden; }
+
+  /* garis lipat & garis gunting */
+  .fold { position: absolute; top: 5mm; bottom: 5mm; width: 0; border-left: .2mm solid #c8c8c8; z-index: 2; }
+  .cutv { position: absolute; top: 5mm; bottom: 5mm; width: 0; border-left: .3mm dashed #888; z-index: 2; }
+  .cutv span { position: absolute; top: 69mm; left: -2mm; transform: translateY(-50%); background: #fff; font-size: 9pt; line-height: 1; padding: .6mm 0; }
+
+  h2 { font-size: 7.6pt; font-weight: 800; letter-spacing: .03em; margin: 0 0 1.2mm; padding-bottom: .5mm; border-bottom: .3mm solid #111; }
+  h2 + * { margin-top: 0; }
+  .gap { margin-top: 2.4mm; }
+  p { margin: 0 0 1mm; text-align: justify; hyphens: auto; }
+  ol, ul { margin: 0 0 1mm 3.6mm; }
+  li { margin: 0 0 .55mm; text-align: justify; hyphens: auto; }
+  ul.dash { list-style: none; margin-left: 0; }
+  ul.dash li { position: relative; padding-left: 2.4mm; }
+  ul.dash li::before { content: "-"; position: absolute; left: 0; }
+  .key { display: inline-block; font-size: 5.6pt; font-weight: 700; border: .25mm solid #111; border-radius: .8mm; padding: 0 .7mm; line-height: 1.3; white-space: nowrap; }
+  .small { font-size: 5.8pt; color: #333; }
+  .box { border: .3mm solid #111; border-radius: 1.2mm; padding: 1.1mm 1.6mm; margin: 1.2mm 0; }
+
+  /* kartu */
+  .kartu h1 { font-size: 12pt; font-weight: 800; margin-bottom: 2.4mm; }
+  .kartu h3 { font-size: 7.8pt; font-weight: 800; margin-bottom: 1.2mm; }
+  .field { display: grid; grid-template-columns: 26mm 2mm 1fr; align-items: end; font-size: 6.3pt; font-weight: 600; margin-bottom: 1.6mm; }
+  .field .v { border-bottom: .25mm dotted #222; height: 4mm; }
+  /* garis potong horizontal: posisi sama persis di sisi depan & belakang */
+  .cuth { position: absolute; left: 0; right: 0; top: 74mm; border-top: .3mm dashed #888; z-index: 2; }
+  .cuth span { position: absolute; left: 50%; top: 0; transform: translate(-50%, -55%); background: #fff; padding: 0 1mm; font-size: 9pt; line-height: 1; }
+  .half { position: absolute; left: 6.5mm; right: 6.5mm; }
+  .half.atas { top: 8mm; }
+  .half.bawah { top: 78mm; }
+
+  /* sampul */
+  .cover { display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; padding: 12mm 6.5mm 11mm; }
+  .cover .logo { width: 21mm; }
+  .cover .t1 { font-size: 13pt; font-weight: 800; letter-spacing: .02em; line-height: 1.1; }
+  .cover .t2 { font-size: 7pt; letter-spacing: .2em; color: #444; margin-top: .8mm; }
+  .cover .img { width: 50mm; }
+  .cover .model { font-size: 11.5pt; font-weight: 800; }
+  .cover .spec { font-size: 7.2pt; font-weight: 600; margin-top: .6mm; }
+  .cover .fn { font-size: 6pt; letter-spacing: .06em; margin-top: 1.6mm; color: #444; }
+  .cover .bk { font-size: 10pt; font-weight: 800; letter-spacing: .05em; border-top: .35mm solid #111; padding-top: 2mm; width: 78mm; }
+
+  /* panel kontrol & bagian */
+  figure svg { display: block; width: 100%; height: auto; }
+  .fungsi li { margin-bottom: .4mm; font-size: 6.4pt; line-height: 1.3; }
+  .fungsi b { display: block; }
+
+  /* ketentuan */
+  .terms { font-size: 6.6pt; line-height: 1.36; }
+  .terms h4 { font-size: 6.5pt; font-weight: 800; margin: 1.6mm 0 .5mm; }
+  .terms h4:first-child { margin-top: 0; }
+  .terms li { margin-bottom: .6mm; }
+  .terms h4 { margin-top: 2.2mm; }
+</style>
+</head>
+<body>
+
+<!-- =============================== SISI LUAR =============================== -->
+<section class="sheet">
+  <!-- Panel 1: Kartu Layanan Purna Jual -->
+  <div class="panel kartu">
+   <div class="half atas">
+    <h1>Kartu Layanan Purna Jual</h1>
+    <h3>Lembar Layanan Purna Jual /Toko</h3>
+    <div class="field"><span>Nama Konsumen</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Alamat</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>No. Tlpn. / HP</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Merk dan Tipe Barang</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>No. Seri Barang</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Nama Toko</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Tanggal Pembelian</span><span>:</span><span class="v"></span></div>
+   </div>
+    <div class="cuth"><span>✂</span></div>
+   <div class="half bawah">
+    <h3>Lembar Konsumen</h3>
+    <div class="field"><span>Nama Konsumen</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Alamat</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>No. Tlpn. / HP</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Merk dan Tipe Barang</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>No. Seri Barang</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Nama Toko</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Tanggal Pembelian</span><span>:</span><span class="v"></span></div>
+   </div>
+  </div>
+
+  <!-- Panel 2: Isi kardus, nama bagian, fungsi tombol -->
+  <div class="panel">
+    <h2>ISI KARDUS</h2>
+    <ul class="dash">
+      <li>1 Unit Penanak Nasi Listrik Multi Fungsi Finito RC-002 (dengan tutup)</li>
+      <li>Buku Petunjuk Penggunaan</li>
+      <li>Kartu Garansi</li>
+    </ul>
+    <h2 class="gap">NAMA BAGIAN</h2>
+    <figure style="width:88%;margin:0 auto">
+      <svg viewBox="0 0 1200 600" font-family="Inter, sans-serif" font-size="40" font-weight="600">
+        <image href="assets/produk.jpg" x="320" y="0" width="560" height="560"/>
+        <g stroke="#111" stroke-width="3.5" fill="#111">
+          <line x1="600" y1="40"  x2="900" y2="40"/><circle cx="600" cy="40" r="7"/>
+          <line x1="740" y1="120" x2="900" y2="120"/><circle cx="740" cy="120" r="7"/>
+          <line x1="485" y1="130" x2="310" y2="130"/><circle cx="485" cy="130" r="7"/>
+          <line x1="440" y1="330" x2="310" y2="330"/><circle cx="440" cy="330" r="7"/>
+          <line x1="520" y1="448" x2="310" y2="448"/><circle cx="520" cy="448" r="7"/>
+          <line x1="720" y1="530" x2="900" y2="530"/><circle cx="720" cy="530" r="7"/>
+        </g>
+        <text x="912" y="54">1. Pegangan</text>
+        <text x="912" y="134">2. Tutup</text>
+        <text x="298" y="144" text-anchor="end">3. Lubang uap</text>
+        <text x="298" y="344" text-anchor="end">4. Badan utama</text>
+        <text x="298" y="462" text-anchor="end">5. Panel kontrol</text>
+        <text x="912" y="544">6. Dasar</text>
+      </svg>
+    </figure>
+    <p class="small">Di dalam: <b>panci dalam</b> anti lengket bergaris <b>MAX</b> yang <b>menyatu dengan badan utama dan tidak dapat dilepas</b>.</p>
+
+    <h2 class="gap">PENJELASAN FUNGSI TOMBOL</h2>
+    <figure style="margin-bottom:1mm">
+      <svg viewBox="0 0 520 96" font-family="Inter, sans-serif" font-weight="700" text-anchor="middle">
+        <rect x="2" y="2" width="516" height="92" rx="14" fill="#f1f1f1" stroke="#999" stroke-width="2"/>
+        <g font-size="17">
+          <text x="55" y="44">COOK</text><text x="55" y="66">RICE</text>
+          <text x="152" y="44">COOK</text><text x="152" y="66">PORRIDGE</text>
+          <circle cx="260" cy="48" r="40" fill="none" stroke="#111" stroke-width="2.5"/>
+          <text x="260" y="42" font-size="18">SELECT</text><line x1="228" y1="49" x2="292" y2="49" stroke="#111" stroke-width="2.5"/><text x="260" y="70" font-size="18">STOP</text>
+          <text x="365" y="44">HOT</text><text x="365" y="66">POT</text>
+          <text x="460" y="44">KEEP</text><text x="460" y="66">WARM</text>
+        </g>
+      </svg>
+    </figure>
+    <ol class="fungsi">
+      <li><b>COOK RICE (Masak Nasi)</b>Memasak nasi; setelah matang otomatis beralih ke KEEP WARM.</li>
+      <li><b>COOK PORRIDGE (Masak Bubur)</b>Memasak bubur nasi, bubur kacang hijau, atau oatmeal.</li>
+      <li><b>SELECT / STOP (Pilih / Berhenti)</b>Tekan berulang untuk memilih fungsi; tekan dan tahan untuk berhenti.</li>
+      <li><b>HOT POT (Rebus / Kuah)</b>Memanaskan terus-menerus untuk mi, sup, dan sayur. Dihentikan manual.</li>
+      <li><b>KEEP WARM (Jaga Hangat)</b>Menjaga makanan yang sudah matang tetap hangat.</li>
+    </ol>
+  </div>
+
+  <!-- Panel 3: Sampul -->
+  <div class="panel cover">
+    <img class="logo" src="assets/logo-finito.png" alt="Finito">
+    <div><div class="t1">PENANAK NASI LISTRIK<br>MULTI FUNGSI</div><div class="t2">MULTIFUNCTION RICE COOKER</div></div>
+    <img class="img" src="assets/produk.jpg" alt="Finito Penanak Nasi Listrik Multi Fungsi">
+    <div><div class="model">MODEL : RC-002</div><div class="spec">220V, 500Watt, 50Hz</div>
+      <div class="fn">COOK RICE • COOK PORRIDGE • HOT POT • KEEP WARM</div></div>
+    <div class="bk">BUKU PETUNJUK PENGGUNAAN</div>
+  </div>
+
+  <div class="cutv" style="left:105mm"><span>✂</span></div>
+  <div class="fold" style="left:210mm"></div>
+</section>
+
+<!-- =============================== SISI DALAM =============================== -->
+<section class="sheet">
+  <!-- Panel 4: Peringatan -->
+  <div class="panel">
+    <h2>PERINGATAN!</h2>
+    <ol>
+      <li>Gunakan sumber listrik <b>220V~ 50Hz</b> sesuai label produk, pada stopkontak tersendiri yang memiliki <b>arde (grounding)</b> baik.</li>
+      <li>Untuk mencegah sengatan listrik, <b>jangan merendam</b> produk, kabel, dan steker ke dalam air, dan jangan meletakkan produk di bawah keran air mengalir. Panci dalam menyatu dengan badan produk.</li>
+      <li>Jangan menyentuh steker atau mengoperasikan produk dengan tangan basah.</li>
+      <li>Jika kabel daya rusak, harus diganti oleh pusat servis resmi atau orang yang berkualifikasi. Jangan gunakan produk bila kabel, steker, atau badan produk rusak.</li>
+      <li>Jangan membongkar, memperbaiki, atau memodifikasi produk sendiri.</li>
+      <li>Produk dapat digunakan oleh anak usia 8 tahun ke atas dan orang dengan keterbatasan fisik, sensorik, atau mental hanya bila diawasi atau telah diberi petunjuk penggunaan yang aman. Anak-anak tidak boleh bermain dengan produk. Jauhkan dari jangkauan anak di bawah 8 tahun.</li>
+      <li><b>Permukaan menjadi panas</b> saat dan sesaat setelah digunakan. Jangan menyentuh tutup dan panci dalam.</li>
+      <li><b>Uap panas</b> keluar dari lubang uap. Jauhkan wajah dan tangan, dan jangan menutup lubang uap.</li>
+      <li>Jangan memindahkan produk saat sedang bekerja atau berisi makanan/cairan panas.</li>
+      <li>Letakkan pada permukaan datar, kering, dan tahan panas, minimal 10 cm dari dinding, jauh dari sumber api dan benda mudah terbakar.</li>
+      <li>Jangan menyalakan produk dalam keadaan panci kosong. Isi panci <b>tidak boleh melebihi garis MAX</b>.</li>
+      <li>Jangan mencoba melepas panci dalam, dan jangan meletakkan produk di atas kompor atau di dalam <i>microwave</i>.</li>
+      <li>Hanya untuk penggunaan rumah tangga di dalam ruangan. Produk tidak untuk dioperasikan dengan <i>timer</i> eksternal atau kendali jarak jauh.</li>
+      <li>Cabut steker setelah digunakan dan sebelum membersihkan, dengan memegang stekernya, bukan menarik kabelnya.</li>
+      <li>Pada pemakaian pertama mungkin muncul sedikit asap atau bau; hal ini normal dan akan hilang setelah beberapa kali pemakaian.</li>
+    </ol>
+  </div>
+
+  <!-- Panel 5: Petunjuk penggunaan + perawatan -->
+  <div class="panel">
+    <h2>PETUNJUK PENGGUNAAN</h2>
+    <ol>
+      <li>Sebelum pemakaian pertama, bersihkan bagian dalam panci dengan spons lembut dan sedikit sabun, lalu lap beberapa kali dengan kain lembap hingga bersih dan keringkan. Cuci tutup secara terpisah.</li>
+      <li>Cuci beras di wadah terpisah, lalu masukkan beras ke panci dalam. Tuang air menggunakan gelas/wadah sesuai selera, <b>jangan mengisi langsung di bawah keran</b> dan <b>jangan melebihi garis MAX</b>.</li>
+      <li>Lap bila ada air atau butiran beras yang tumpah di bibir panci maupun badan produk. Ratakan beras, lalu pasang tutup.</li>
+      <li>Hubungkan steker ke stopkontak. Tekan <span class="key">SELECT/STOP</span> berulang kali hingga indikator fungsi yang diinginkan menyala (<b>COOK RICE</b>, <b>COOK PORRIDGE</b>, <b>HOT POT</b>, atau <b>KEEP WARM</b>). Proses dimulai otomatis.</li>
+      <li><b>COOK RICE</b> dan <b>COOK PORRIDGE</b> otomatis beralih ke <b>KEEP WARM</b> setelah matang. Diamkan nasi ±10 menit sebelum tutup dibuka agar lebih pulen.</li>
+      <li><b>HOT POT tidak berhenti otomatis.</b> Awasi selama memasak, jangan biarkan air habis, dan hentikan secara manual.</li>
+      <li>Untuk berhenti, tekan dan tahan <span class="key">SELECT/STOP</span>, lalu cabut steker.</li>
+    </ol>
+    <div class="box small">Bila produk mati sendiri saat memasak (misalnya air habis), pengaman suhu sedang bekerja. Cabut steker, biarkan dingin, periksa isi panci, lalu gunakan kembali.</div>
+
+    <h2 class="gap">CARA PERAWATAN</h2>
+    <ol>
+      <li>Cabut steker dan tunggu produk dingin sebelum dibersihkan.</li>
+      <li>Bersihkan bagian dalam panci dengan spons lembut dan sedikit sabun, lalu lap dengan kain lembap hingga bersih. Buang sisa air dengan memiringkan produk perlahan, jaga agar air tidak mengenai panel kontrol dan bagian bawah produk.</li>
+      <li>Cuci tutup secara terpisah. Jangan gunakan sabut kawat atau benda tajam yang dapat merusak lapisan anti lengket.</li>
+      <li>Lap badan luar dengan kain lembap, lalu keringkan. Jangan merendam produk atau mencucinya di bawah keran.</li>
+      <li>Kerak putih (mineral air) di dasar panci: isi campuran air dan cuka putih, panaskan sebentar dengan HOT POT, buang, lalu lap bersih.</li>
+      <li>Pastikan semua bagian kering sebelum digunakan atau disimpan.</li>
+    </ol>
+  </div>
+
+  <!-- Panel 6: Ketentuan layanan purna jual (balik kartu) -->
+  <div class="panel terms">
+   <div class="half atas">
+    <h4>PERHATIAN :</h4>
+    <ul class="dash">
+      <li>Jaminan purna jual berlaku selama 1 (satu) tahun dari tanggal pembelian.</li>
+      <li>Jaminan purna jual bebas biaya diberikan selama 1 tahun berlaku untuk penggantian / jasa perbaikan mesin / motor dan kerusakan suku cadang yang dijamin yaitu suku cadang dan kabel power.</li>
+      <li>Jaminan purna jual hanya berlaku apabila lembar konsumen telah diisi lengkap dan dibubuhi tanda tangan dan stempel toko.</li>
+      <li>Jaminan purna jual berlaku untuk produk elektronika dan produk telematika yang diedarkan oleh PT. Cahaya Anugrah Primaniaga dan berlaku diseluruh wilayah Indonesia.</li>
+      <li>Persyaratan melakukan klaim layanan purna jual yaitu pengguna harus membawa barang dan menunjukan kartu layanan purna jual, kemasan dan nota / faktur pembelian.</li>
+      <li>Jaminan purna jual hanya berlaku untuk kerusakan mesin/ motor dan suku cadang yang dijamin dengan kerusakan disebabkan kesalahan pabrik / proses produksi dengan kondisi segel pabrik pada barang masih utuh.</li>
+    </ul>
+   </div>
+    <div class="cuth"><span>✂</span></div>
+   <div class="half bawah">
+    <h4>PROSEDUR KLAIM LAYANAN PURNA JUAL :</h4>
+    <ul class="dash">
+      <li>Konsumen datang ke pusat layanan purna jual / service center yang terdekat pada jam kerja dengan membawa persyaratan pengajuan klaim.</li>
+    </ul>
+    <h4>LAYANAN PURNA JUAL TIDAK BERLAKU BILA :</h4>
+    <ul class="dash">
+      <li>Masa berlaku Jaminan purna jual barang telah berakhir.</li>
+      <li>Konsumen tidak dapat menunjukan kartu layanan purna jual, kemasan dan nota / faktur pembelian pada saat mengajukan klaim jaminan purna jual.</li>
+      <li>Kerusakan barang berupa kerusakan casing /cover/penutup/pegangan, wadah dan lainnya, kerusakan mesin / motor dan suku cadang yang dijamin karena kesalahan pemakaian / kesalahan perawatan / akibat terjatuh / akibat benturan / bencana alam.</li>
+      <li>Nomor seri / model / tipe barang berbeda, kartu garansi rusak / diubah / terdapat bekas hapusan / tidak diisi lengkap dan tidak ada stampel toko.</li>
+      <li>Segel pabrik pada barang rusak atau mesin / motor / suku cadang / kabel power telah direparasi di tempat lain atau telah dimodifikasi.</li>
+      <li>Kerusakan diakibatkan daya/voltase listrik pada saat pemakaian tidak stabil.</li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="fold" style="left:105mm"></div>
+  <div class="cutv" style="left:210mm"><span>✂</span></div>
+</section>
+
+</body>
+</html>
