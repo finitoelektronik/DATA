@@ -44,7 +44,7 @@ Di file asli tidak ada kolom merek dan harga. Merek di database (kolom `merek`, 
 
 | Merek | Awalan model | Model | Sumber |
 |---|---|---|---|
-| **Finito** | CF, CFX, SB, TB | CF-1442, CF-2660, CFX-1450, CFX-1455, SB-1442, TB-1042, TB-2060 | pengguna, 11 Des 2026 (CFX ikut awalan CF) |
+| **Finito** | CF, CFX, SB, TB | CF-1442, CF-2660, CFX-1450, CFX-1455, SB-1442, TB-1042, TB-2060 | pengguna, 11 Des 2026 |
 | **Quality** | QB, QBX, AV | QB-1045, QB-3260, QBX-1045, QBX-3260, AVA1500-60-1P, AV-1500, AV-1700, AV-1800 | AV: pengguna · QB/QBX: gambar kotak kemasan |
 | **Phoenix** | PH | PH-1442, PH-2660 | pengguna |
 | **Polax** | PX | PX-1442, PX-2660, PX-1045 | gambar kotak kemasan |

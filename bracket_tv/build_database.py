@@ -95,8 +95,8 @@ GAMBAR_KEMASAN = {'QB-1045', 'QB-3260', 'QBX-1045', 'QBX-3260', 'PX-1442', 'PX-2
 # Merek per awalan model (urutan penting: awalan lebih panjang dulu)
 #  - dari pengguna 11 Des 2026: CF/SB/TB = Finito, PH = Phoenix, FB = First by quality, JP = Jupiter, AV = Quality
 #  - dari gambar kotak kemasan: QB/QBX = Quality, PX = Polax
-#  - CFX diikutkan ke Finito (awalan CF)
-MEREK = [('CFX', 'Finito', 'awalan CF (dianggap sama dengan CF)'), ('CF', 'Finito', 'pengguna'),
+#  - CFX = Finito (dikonfirmasi pengguna)
+MEREK = [('CFX', 'Finito', 'pengguna'), ('CF', 'Finito', 'pengguna'),
          ('SB', 'Finito', 'pengguna'), ('TB', 'Finito', 'pengguna'), ('PH', 'Phoenix', 'pengguna'),
          ('FB', 'First by quality', 'pengguna'), ('JP', 'Jupiter', 'pengguna'), ('AV', 'Quality', 'pengguna'),
          ('QB', 'Quality', 'gambar kotak kemasan'), ('PX', 'Polax', 'gambar kotak kemasan')]

@@ -1,8 +1,8 @@
 ﻿no,merek,model,kategori,vesa_mm,ukuran_layar_inci,kemiringan,beban_maks_kg,isi_per_karton,ukuran_karton_luar,berat_bersih_karton_kg,berat_kotor_karton_kg,jenis_gambar,sumber_merek,jenis_sama_beda_merek,gambar
 1,Finito,CF-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,pengguna,"QB-1045, PH-1442, PX-1442, JP-1445",gambar/01_CF-1442_1.png
 2,Finito,CF-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,pengguna,"QB-3260, PH-2660, PX-2660, JP-2660",gambar/02_CF-2660_1.png
-3,Finito,CFX-1450,Bracket dinding lengan ayun (full motion),200 × 200,14–50,±15°,30,10,"67 × 29,5 × 24 cm",12.1,12.6,produk,awalan CF (dianggap sama dengan CF),QBX-1045,gambar/03_CFX-1450_1.png
-4,Finito,CFX-1455,Bracket dinding lengan ayun (full motion),400 × 400,14–55,±15°,30,10,"67 × 29,5 × 24 cm",13.8,14.3,produk,awalan CF (dianggap sama dengan CF),QBX-3260,gambar/04_CFX-1455_1.png
+3,Finito,CFX-1450,Bracket dinding lengan ayun (full motion),200 × 200,14–50,±15°,30,10,"67 × 29,5 × 24 cm",12.1,12.6,produk,pengguna,QBX-1045,gambar/03_CFX-1450_1.png
+4,Finito,CFX-1455,Bracket dinding lengan ayun (full motion),400 × 400,14–55,±15°,30,10,"67 × 29,5 × 24 cm",13.8,14.3,produk,pengguna,QBX-3260,gambar/04_CFX-1455_1.png
 5,Finito,SB-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,pengguna,"FB-1045, PX-1045",gambar/05_SB-1442_1.png
 6,Finito,TB-1042,Bracket dinding tetap (fixed),200 × 200,14–42,,30,20,"49,5 × 31 × 20,5 cm",7.8,8.8,produk,pengguna,,gambar/06_TB-1042_1.png
 7,Finito,TB-2060,Bracket dinding tetap (fixed),400 × 400,26–60,,35,20,"53,5 × 49,5 × 20,5 cm",13.8,14.8,produk,pengguna,,gambar/07_TB-2060_1.png
