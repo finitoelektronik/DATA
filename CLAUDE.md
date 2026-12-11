@@ -47,12 +47,14 @@ Peraturan ini berlaku untuk **semua perintah** yang dikerjakan di repo ini.
 - Harga sama untuk semua toko; deposit tidak bisa ditarik tunai; tempo perlu persetujuan SINOSURE.
 - Harga MD per produk **belum ada** di repo.
 
-### Antena (`data/antena/TV_ANTENNA_TABLE.xlsx`, belum tersimpan)
+### Antena (`data/antena/TV_ANTENNA_TABLE.xlsx`)
 - Merek: FINITO dan ELSTON. Kategori: Yagi outdoor, panel indoor dua pita (VHF+UHF), panel indoor pasif, dll.
 - Contoh dari tabel (dari screenshot sesi "Data antena"): ELSTON EL-77B / EL-77D / FAD-888LM 11–14 dBi UHF; FAD-N880 25–30 dBi UHF; FAD-S950 (booster) 22–28 dBi; FAD-750-2 ("UFO", tiang) 16–20 dBi, 470–806 MHz;
   FAD-600/600Z/ID300 12–18 / 22–28 dBi, 174–230 & 470–860 MHz; FAD-25L / ELSTON-C600 0–5 dBi (pasif).
 - **Perhatian:** di Excel, posisi gambar pada baris 14–22 bergeser dari modelnya. Cocokkan foto dengan model secara manual.
 - Katalog/PDF antena di `dokumen/antena/` dibuat sebelum Excel ini tersedia; ganti datanya dengan Excel.
+- Versi Bahasa Indonesia: `dokumen/antena/Tabel_Parameter_Antena_TV_ID.xlsx`. Gambar PNG di Excel asli punya latar transparan: tempel di atas latar putih saat diekstrak, kalau tidak latarnya jadi hitam.
+- Pasangan foto: EL-101-2/F18C-2 = panel + adaptor listrik; EL-101-1/F16C = panel + kabel booster inline; Elston = motif piramida, Finito = motif garis V. FAD-S950 = Yagi dengan reflektor jaring (biru); FAD-N880 = Yagi panjang dengan booster di tiang.
 
 ### Rice cooker RC-002
 - Nama unit: Penanak Nasi Listrik Multi Fungsi. Panci dalam menyatu (tidak bisa dilepas).

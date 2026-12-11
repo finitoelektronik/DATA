@@ -14,7 +14,7 @@ Tempat semua data dan dokumen yang pernah dikirim pengguna. **Aturan kerja ada d
 | File | Isi | Diterima |
 |---|---|---|
 | `data/harga/Harga_Mitra_CAP.pptx` | Skema Harga Mitra CAP (FINITO · ELSTON · GOTAMA): potongan tempo/tunai 0–3%, deposit 4–7% dari sisa saldo, simulasi harga, bonus akhir tahun (persen belum diisi), aturan SINOSURE | 25 Nov 2026 |
-| `data/antena/TV_ANTENNA_TABLE.xlsx` | **Belum tersimpan.** Tabel parameter antena dari pabrik China: 23 baris produk dengan foto, model, gain, frekuensi, ukuran kemasan, isi per karton, N.W/G.W. Masih ada di sesi "Data antena" (sekitar 34 MB). | 11 Des 2026 |
+| `data/antena/TV_ANTENNA_TABLE.xlsx` | Tabel parameter antena dari pabrik China (asli, sekitar 34 MB): 23 baris produk dengan foto, model, gain, frekuensi, ukuran kemasan, isi per karton, N.W/G.W. | 11 Des 2026 |
 
 ## Indeks dokumen (`dokumen/`)
 
