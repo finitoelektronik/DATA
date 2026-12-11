@@ -1,0 +1,667 @@
+{
+  "sumber": "TV ANTENNA TABLE 2026 Indo .xlsx",
+  "jumlah_produk": 23,
+  "produk": [
+    {
+      "no": 1,
+      "merek": "Elston",
+      "model": "ELSTON EL-77B",
+      "kategori": "Antena TV luar ruangan (Yagi)",
+      "gain": "11–14 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2",
+      "parameter_detail": "1. Gain: 11–14 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2",
+      "ukuran_kotak_kemasan": "41,5 × 10,5 × 6,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 41.5,
+        "l_cm": 10.5,
+        "t_cm": 6.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "44 × 43 × 35 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.0,
+        "l_cm": 43.0,
+        "t_cm": 35.0
+      },
+      "berat_bersih_karton_kg": 10.4,
+      "berat_kotor_karton_kg": 11.4,
+      "gambar": [
+        "gambar/01_ELSTON-EL-77B_1.png"
+      ]
+    },
+    {
+      "no": 2,
+      "merek": "Elston",
+      "model": "ELSTON EL-77D",
+      "kategori": "Antena TV luar ruangan (Yagi)",
+      "gain": "11–14 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2",
+      "parameter_detail": "1. Gain: 11–14 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2",
+      "ukuran_kotak_kemasan": "41,5 × 10,5 × 6 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 41.5,
+        "l_cm": 10.5,
+        "t_cm": 6.0
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "44 × 43 × 32,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.0,
+        "l_cm": 43.0,
+        "t_cm": 32.5
+      },
+      "berat_bersih_karton_kg": 11.2,
+      "berat_kotor_karton_kg": 12.2,
+      "gambar": [
+        "gambar/02_ELSTON-EL-77D_1.png"
+      ]
+    },
+    {
+      "no": 3,
+      "merek": "Finito",
+      "model": "FAD-888LM",
+      "kategori": "Antena TV luar ruangan (Yagi)",
+      "gain": "11–14 dBi",
+      "frekuensi": "470–862 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2",
+      "parameter_detail": "1. Gain: 11–14 dBi; 2. Frekuensi: 470–862 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2",
+      "ukuran_kotak_kemasan": "80,5 × 17,5 × 6,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 80.5,
+        "l_cm": 17.5,
+        "t_cm": 6.5
+      },
+      "isi_per_karton": null,
+      "ukuran_karton_luar": "–",
+      "ukuran_karton_luar_cm": null,
+      "berat_bersih_karton_kg": null,
+      "berat_kotor_karton_kg": null,
+      "gambar": [
+        "gambar/03_FAD-888LM_1.png"
+      ]
+    },
+    {
+      "no": 4,
+      "merek": "Finito",
+      "model": "FAD-600",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "12–18 dBi / 22–28 dBi",
+      "frekuensi": "174–230 MHz / 470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 12–18 dBi / 22–28 dBi; 2. Frekuensi: 174–230 MHz / 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 37 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 37.0
+      },
+      "berat_bersih_karton_kg": 14.4,
+      "berat_kotor_karton_kg": 15.4,
+      "gambar": [
+        "gambar/04_FAD-600_1.png"
+      ]
+    },
+    {
+      "no": 5,
+      "merek": "Finito",
+      "model": "FAD-600Z",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "12–18 dBi / 22–28 dBi",
+      "frekuensi": "174–230 MHz / 470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 12–18 dBi / 22–28 dBi; 2. Frekuensi: 174–230 MHz / 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 27 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 27.0
+      },
+      "berat_bersih_karton_kg": 11.4,
+      "berat_kotor_karton_kg": 12.4,
+      "gambar": [
+        "gambar/05_FAD-600Z_1.png"
+      ]
+    },
+    {
+      "no": 6,
+      "merek": "Finito",
+      "model": "FAD-ID300",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "12–18 dBi / 22–28 dBi",
+      "frekuensi": "174–230 MHz / 470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 12–18 dBi / 22–28 dBi; 2. Frekuensi: 174–230 MHz / 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "44,5 × 37 × 27 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.5,
+        "l_cm": 37.0,
+        "t_cm": 27.0
+      },
+      "berat_bersih_karton_kg": 9,
+      "berat_kotor_karton_kg": 10,
+      "gambar": [
+        "gambar/06_FAD-ID300_1.png"
+      ]
+    },
+    {
+      "no": 7,
+      "merek": "Finito",
+      "model": "FAD-25L",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "0–5 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2",
+      "parameter_detail": "1. Gain: 0–5 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 27 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 27.0
+      },
+      "berat_bersih_karton_kg": 10.5,
+      "berat_kotor_karton_kg": 11.4,
+      "gambar": [
+        "gambar/07_FAD-25L_1.png"
+      ]
+    },
+    {
+      "no": 8,
+      "merek": "Finito",
+      "model": "FAD-25L PRO",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 37 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 37.0
+      },
+      "berat_bersih_karton_kg": 10.5,
+      "berat_kotor_karton_kg": 11.4,
+      "gambar": [
+        "gambar/08_FAD-25L-PRO_1.png"
+      ]
+    },
+    {
+      "no": 9,
+      "merek": "Finito",
+      "model": "FAD AIR PRO 01",
+      "kategori": "Antena TV dalam ruangan (tongkat)",
+      "gain": "0–3,5 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 0–3,5 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "10,8 × 7 × 15,8 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 10.8,
+        "l_cm": 7.0,
+        "t_cm": 15.8
+      },
+      "isi_per_karton": 50,
+      "ukuran_karton_luar": "55,5 × 36,5 × 34 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 55.5,
+        "l_cm": 36.5,
+        "t_cm": 34.0
+      },
+      "berat_bersih_karton_kg": 14.5,
+      "berat_kotor_karton_kg": 15.5,
+      "gambar": [
+        "gambar/09_FAD-AIR-PRO-01_1.png"
+      ]
+    },
+    {
+      "no": 10,
+      "merek": "Elston",
+      "model": "ELSTON-C600",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "0–5 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2",
+      "parameter_detail": "1. Gain: 0–5 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 27 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 27.0
+      },
+      "berat_bersih_karton_kg": 10.5,
+      "berat_kotor_karton_kg": 11.4,
+      "gambar": [
+        "gambar/10_ELSTON-C600_1.png"
+      ]
+    },
+    {
+      "no": 11,
+      "merek": "Elston",
+      "model": "ELSTON-C600 Pro",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 37 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 37.0
+      },
+      "berat_bersih_karton_kg": 10.5,
+      "berat_kotor_karton_kg": 11.4,
+      "gambar": [
+        "gambar/11_ELSTON-C600-Pro_1.png"
+      ]
+    },
+    {
+      "no": 12,
+      "merek": "Elston",
+      "model": "ELSTON EL-101-2",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 37 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 37.0
+      },
+      "berat_bersih_karton_kg": 13.7,
+      "berat_kotor_karton_kg": 14.7,
+      "gambar": [
+        "gambar/12_ELSTON-EL-101-2_1.png",
+        "gambar/12_ELSTON-EL-101-2_2.png"
+      ]
+    },
+    {
+      "no": 13,
+      "merek": "Finito",
+      "model": "Finito F18C-2 / ADK-01",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "20,6 × 7 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 7.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 37 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 37.0
+      },
+      "berat_bersih_karton_kg": 14,
+      "berat_kotor_karton_kg": 15,
+      "gambar": [
+        "gambar/13_Finito-F18C-2-ADK-01_1.png",
+        "gambar/13_Finito-F18C-2-ADK-01_2.png"
+      ]
+    },
+    {
+      "no": 14,
+      "merek": "Elston",
+      "model": "ELSTON EL-101-1",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3",
+      "ukuran_kotak_kemasan": "20,6 × 5 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 5.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 27 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 27.0
+      },
+      "berat_bersih_karton_kg": 10.9,
+      "berat_kotor_karton_kg": 11.9,
+      "gambar": [
+        "gambar/14_ELSTON-EL-101-1_1.png",
+        "gambar/14_ELSTON-EL-101-1_2.png"
+      ]
+    },
+    {
+      "no": 15,
+      "merek": "Finito",
+      "model": "Finito F16C",
+      "kategori": "Antena TV dalam ruangan (panel)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3",
+      "ukuran_kotak_kemasan": "20,6 × 5 × 24,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 20.6,
+        "l_cm": 5.0,
+        "t_cm": 24.5
+      },
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50,5 × 42,7 × 27 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.5,
+        "l_cm": 42.7,
+        "t_cm": 27.0
+      },
+      "berat_bersih_karton_kg": 11.2,
+      "berat_kotor_karton_kg": 12.2,
+      "gambar": [
+        "gambar/15_Finito-F16C_1.png",
+        "gambar/15_Finito-F16C_2.png"
+      ]
+    },
+    {
+      "no": 16,
+      "merek": "Finito",
+      "model": "FAD-750-2",
+      "kategori": "Antena TV luar ruangan",
+      "gain": "16–20 dBi",
+      "frekuensi": "470–806 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3",
+      "parameter_detail": "1. Gain: 16–20 dBi; 2. Frekuensi: 470–806 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3",
+      "ukuran_kotak_kemasan": "38 × 25,5 × 5,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 38.0,
+        "l_cm": 25.5,
+        "t_cm": 5.5
+      },
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "57 × 39,5 × 27,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 57.0,
+        "l_cm": 39.5,
+        "t_cm": 27.5
+      },
+      "berat_bersih_karton_kg": 7.4,
+      "berat_kotor_karton_kg": 8.2,
+      "gambar": [
+        "gambar/16_FAD-750-2_1.png",
+        "gambar/16_FAD-750-2_2.png"
+      ]
+    },
+    {
+      "no": 17,
+      "merek": "Finito",
+      "model": "FAD-S950",
+      "kategori": "Antena TV luar ruangan (multi-elemen + booster)",
+      "gain": "22–28 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 22–28 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "35,5 × 10 × 14 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 35.5,
+        "l_cm": 10.0,
+        "t_cm": 14.0
+      },
+      "isi_per_karton": 15,
+      "ukuran_karton_luar": "52 × 37 × 44,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.0,
+        "l_cm": 37.0,
+        "t_cm": 44.5
+      },
+      "berat_bersih_karton_kg": 17.6,
+      "berat_kotor_karton_kg": 18.6,
+      "gambar": [
+        "gambar/17_FAD-S950_1.png",
+        "gambar/17_FAD-S950_2.png",
+        "gambar/17_FAD-S950_3.png"
+      ]
+    },
+    {
+      "no": 18,
+      "merek": "Finito",
+      "model": "FAD-N880",
+      "kategori": "Antena TV luar ruangan (Yagi + booster)",
+      "gain": "25–30 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤3,5",
+      "parameter_detail": "1. Gain: 25–30 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤3,5",
+      "ukuran_kotak_kemasan": "42,5 × 10 × 9,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 42.5,
+        "l_cm": 10.0,
+        "t_cm": 9.5
+      },
+      "isi_per_karton": 15,
+      "ukuran_karton_luar": "44 × 31,5 × 50 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.0,
+        "l_cm": 31.5,
+        "t_cm": 50.0
+      },
+      "berat_bersih_karton_kg": 14,
+      "berat_kotor_karton_kg": 15,
+      "gambar": [
+        "gambar/18_FAD-N880_1.png",
+        "gambar/18_FAD-N880_2.png",
+        "gambar/18_FAD-N880_3.png"
+      ]
+    },
+    {
+      "no": 19,
+      "merek": "Elston",
+      "model": "ELSTON ES-40",
+      "kategori": "Antena TV dalam ruangan (tipis)",
+      "gain": "0–3 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2,5",
+      "parameter_detail": "1. Gain: 0–3 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2,5",
+      "ukuran_kotak_kemasan": "–",
+      "ukuran_kotak_kemasan_cm": null,
+      "isi_per_karton": 100,
+      "ukuran_karton_luar": "44 × 29,5 × 28 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.0,
+        "l_cm": 29.5,
+        "t_cm": 28.0
+      },
+      "berat_bersih_karton_kg": 6.9,
+      "berat_kotor_karton_kg": 7.6,
+      "gambar": [
+        "gambar/19_ELSTON-ES-40_1.png"
+      ]
+    },
+    {
+      "no": 20,
+      "merek": "Elston",
+      "model": "ELSTON ES-40M",
+      "kategori": "Penguat sinyal antena USB (booster)",
+      "gain": "17–22 dBi",
+      "frekuensi": "470–860 MHz",
+      "impedansi": "75 Ω",
+      "vswr": "≤2,5",
+      "parameter_detail": "1. Gain: 17–22 dBi; 2. Frekuensi: 470–860 MHz; 3. Impedansi: 75 Ω; 4. VSWR: ≤2,5",
+      "ukuran_kotak_kemasan": "–",
+      "ukuran_kotak_kemasan_cm": null,
+      "isi_per_karton": 100,
+      "ukuran_karton_luar": "44 × 29,5 × 36 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.0,
+        "l_cm": 29.5,
+        "t_cm": 36.0
+      },
+      "berat_bersih_karton_kg": 10.5,
+      "berat_kotor_karton_kg": 11.3,
+      "gambar": [
+        "gambar/20_ELSTON-ES-40M_1.png",
+        "gambar/20_ELSTON-ES-40M_2.png"
+      ]
+    },
+    {
+      "no": 21,
+      "merek": "Finito",
+      "model": "F-4250",
+      "kategori": "Radio AM/FM/SW",
+      "gain": null,
+      "frekuensi": null,
+      "impedansi": null,
+      "vswr": null,
+      "parameter_detail": "1. Radio 3 band AM/FM/SW; 2. AM: 530–1600 kHz; 3. FM: 88–108 MHz; 4. SW: 3,0–12 MHz; 5. AC: 220 V / 50 Hz; 6. DC: 3 V (baterai UM-1 × 2)",
+      "ukuran_kotak_kemasan": "21,5 × 7 × 12,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 21.5,
+        "l_cm": 7.0,
+        "t_cm": 12.5
+      },
+      "isi_per_karton": 30,
+      "ukuran_karton_luar": "44,5 × 35,5 × 39 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 44.5,
+        "l_cm": 35.5,
+        "t_cm": 39.0
+      },
+      "berat_bersih_karton_kg": 15.3,
+      "berat_kotor_karton_kg": 16.4,
+      "gambar": [
+        "gambar/21_F-4250_1.png"
+      ]
+    },
+    {
+      "no": 22,
+      "merek": "Finito",
+      "model": "01-HD",
+      "kategori": "Pengering rambut (hair dryer)",
+      "gain": null,
+      "frekuensi": null,
+      "impedansi": null,
+      "vswr": null,
+      "parameter_detail": "1. Arus/tegangan: 10 A, 250 V AC; 2. Daya listrik: 880 W",
+      "ukuran_kotak_kemasan": null,
+      "ukuran_kotak_kemasan_cm": null,
+      "isi_per_karton": 65,
+      "ukuran_karton_luar": "62 × 52 × 56 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 62.0,
+        "l_cm": 52.0,
+        "t_cm": 56.0
+      },
+      "berat_bersih_karton_kg": 22.4,
+      "berat_kotor_karton_kg": 23.4,
+      "gambar": [
+        "gambar/22_01-HD_1.jpeg"
+      ]
+    },
+    {
+      "no": 23,
+      "merek": "Finito",
+      "model": "FNT-HC4",
+      "kategori": "Catokan rambut (hair straightener)",
+      "gain": null,
+      "frekuensi": "50 Hz",
+      "impedansi": null,
+      "vswr": null,
+      "parameter_detail": "1. Daya listrik: 40 W; 2. Voltase: 220 V; 3. Frekuensi: 50 Hz",
+      "ukuran_kotak_kemasan": "34,5 × 5 × 6,5 cm",
+      "ukuran_kotak_kemasan_cm": {
+        "p_cm": 34.5,
+        "l_cm": 5.0,
+        "t_cm": 6.5
+      },
+      "isi_per_karton": 50,
+      "ukuran_karton_luar": "52,5 × 36 × 35 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.5,
+        "l_cm": 36.0,
+        "t_cm": 35.0
+      },
+      "berat_bersih_karton_kg": 14.5,
+      "berat_kotor_karton_kg": 15.5,
+      "gambar": [
+        "gambar/23_FNT-HC4_1.png"
+      ]
+    }
+  ]
+}
