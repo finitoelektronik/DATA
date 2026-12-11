@@ -39,15 +39,27 @@ Satuan berat juga tidak tertulis, dianggap **kg**.
 
 Kategori ditentukan dari gambar dan parameter; tidak tertulis di file asli.
 
-## Catatan / perlu dikonfirmasi ke pabrik
-- **Tidak ada kolom merek dan harga.** Gambar kotak QB-1045/QB-3260/QBX bertuliskan merek **QUALITY**, PX-1442/PX-2660 bertuliskan **POLAX**.
-- **Data kembar:** beberapa model punya parameter, isi karton, ukuran karton, dan berat yang persis sama:
-  - CF-1442 = QB-1045 = PH-1442 = PX-1442 = JP-1445
-  - CF-2660 = QB-3260 = PH-2660 = PX-2660 = JP-2660
-  - CFX-1450 = QBX-1045 · CFX-1455 = QBX-3260
-  - SB-1442 = FB-1045 = PX-1045
-- **Ukuran layar tidak cocok dengan kemasan/nama model:** kotak QB-1045 tertulis **10–45″** (tabel: 14–42), kotak QB-3260 **32–60″** (tabel: 26–60). Nama QBX-3260, FB-1045, PX-1045, JP-1445 juga tidak sesuai angka di tabel.
-- **Gambar dipakai ulang:** SB-1442, FB-1045, PX-1045 memakai foto yang sama; PH-1442 = JP-1445; PH-2660 = JP-2660; QBX-1045 dan QBX-3260 memakai gambar kotak yang sama.
+## Merek
+- **Tidak ada kolom merek dan harga di file asli.** Dari gambar kotak: QB-1045/QB-3260/QBX = **QUALITY**, PX-1442/PX-2660 = **POLAX**.
+  Merek model lain (CF, CFX, SB, TB, FB, PH, JP, AV) belum diketahui.
+
+## Jenis sama, beda merek
+Model di bawah ini **jenis yang sama, hanya beda merek** (dikonfirmasi pengguna, 11 Des 2026).
+Parameter, isi karton, ukuran karton, dan beratnya sama persis. Di database tercatat di kolom `jenis_sama_beda_merek`.
+
+| Jenis | Model (merek berbeda) |
+|---|---|
+| Tilt, VESA 200 × 200, 14–42″, 40 kg | CF-1442 · QB-1045 (QUALITY) · PH-1442 · PX-1442 (POLAX) · JP-1445 |
+| Tilt, VESA 400 × 400, 26–60″, 40 kg | CF-2660 · QB-3260 (QUALITY) · PH-2660 · PX-2660 (POLAX) · JP-2660 |
+| Full motion, VESA 200 × 200, 14–50″, 30 kg | CFX-1450 · QBX-1045 (QUALITY) |
+| Full motion, VESA 400 × 400, 14–55″, 30 kg | CFX-1455 · QBX-3260 (QUALITY) |
+| Tilt, VESA 200 × 200, 14–42″, 30 kg | SB-1442 · FB-1045 · PX-1045 |
+
+Karena jenisnya sama, wajar kalau beberapa model memakai foto produk yang sama.
+
+## Catatan lain / perlu dikonfirmasi
+- **Ukuran layar di kotak kemasan berbeda dengan tabel:** kotak QB-1045 tertulis **10–45″** (tabel: 14–42), kotak QB-3260 **32–60″** (tabel: 26–60).
+- QBX-1045 dan QBX-3260 memakai satu gambar kotak yang sama (kotak itu memuat kedua tipe).
 - Gambar QB-1045, QB-3260, QBX-1045, QBX-3260, PX-1442, PX-2660 adalah **gambar kotak kemasan**, bukan foto produk.
 - Di file asli, beban maksimal **CFX-1450, CFX-1455 (30 kg)** dan **TB-2060 (35 kg)** ditulis **merah** (kemungkinan nilai yang diubah). Warna merah tetap dipertahankan di versi Indonesia.
 - CFX-1450/CFX-1455 tertulis "Tilt ±15°" walaupun jenisnya lengan ayun; derajat putar (swivel) tidak tercantum.

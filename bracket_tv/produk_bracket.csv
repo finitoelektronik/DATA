@@ -1,24 +1,24 @@
-﻿no,model,kategori,vesa_mm,ukuran_layar_inci,kemiringan,beban_maks_kg,isi_per_karton,ukuran_karton_luar,berat_bersih_karton_kg,berat_kotor_karton_kg,jenis_gambar,merek_di_kemasan,gambar
-1,CF-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,,gambar/01_CF-1442_1.png
-2,CF-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,,gambar/02_CF-2660_1.png
-3,CFX-1450,Bracket dinding lengan ayun (full motion),200 × 200,14–50,±15°,30,10,"67 × 29,5 × 24 cm",12.1,12.6,produk,,gambar/03_CFX-1450_1.png
-4,CFX-1455,Bracket dinding lengan ayun (full motion),400 × 400,14–55,±15°,30,10,"67 × 29,5 × 24 cm",13.8,14.3,produk,,gambar/04_CFX-1455_1.png
-5,SB-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,,gambar/05_SB-1442_1.png
-6,TB-1042,Bracket dinding tetap (fixed),200 × 200,14–42,,30,20,"49,5 × 31 × 20,5 cm",7.8,8.8,produk,,gambar/06_TB-1042_1.png
-7,TB-2060,Bracket dinding tetap (fixed),400 × 400,26–60,,35,20,"53,5 × 49,5 × 20,5 cm",13.8,14.8,produk,,gambar/07_TB-2060_1.png
-8,QB-1045,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,kotak kemasan,QUALITY,gambar/08_QB-1045_1.png
-9,QB-3260,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,kotak kemasan,QUALITY,gambar/09_QB-3260_1.png
-10,QBX-1045,Bracket dinding lengan ayun (full motion),200 × 200,14–50,±15°,30,10,"67 × 29,5 × 24 cm",12.1,12.6,kotak kemasan,QUALITY,gambar/10_QBX-1045_1.jpg
-11,QBX-3260,Bracket dinding lengan ayun (full motion),400 × 400,14–55,±15°,30,10,"67 × 29,5 × 24 cm",13.8,14.3,kotak kemasan,QUALITY,gambar/11_QBX-3260_1.jpg
-12,FB-1045,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,,gambar/12_FB-1045_1.png
-13,PH-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,,gambar/13_PH-1442_1.jpg
-14,PH-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,,gambar/14_PH-2660_1.jpg
-15,PX-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,kotak kemasan,POLAX,gambar/15_PX-1442_1.png
-16,PX-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,kotak kemasan,POLAX,gambar/16_PX-2660_1.png
-17,PX-1045,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,,gambar/17_PX-1045_1.png
-18,JP-1445,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,,gambar/18_JP-1445_1.jpg
-19,JP-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,,gambar/19_JP-2660_1.jpg
-20,AVA1500-60-1P,Stand TV beroda (trolley),600 × 400,32–80,,45.5,1,94 × 62 × 13 cm,16.1,17.1,produk,,gambar/20_AVA1500-60-1P_1.png
-21,AV-1500,Stand TV beroda (trolley),600 × 400,32–65,,45,1,144 × 36 × 8 cm,10,11,produk,,gambar/21_AV-1500_1.png
-22,AV-1700,Stand TV beroda (trolley),600 × 400,32–70,,55,1,147 × 55 × 6 cm,11,12,produk,,gambar/22_AV-1700_1.png
-23,AV-1800,Stand TV beroda (trolley),600 × 900,42–100,,55,1,172 × 63 × 8 cm,21,22,produk,,gambar/23_AV-1800_1.png
+﻿no,model,kategori,vesa_mm,ukuran_layar_inci,kemiringan,beban_maks_kg,isi_per_karton,ukuran_karton_luar,berat_bersih_karton_kg,berat_kotor_karton_kg,jenis_gambar,merek_di_kemasan,jenis_sama_beda_merek,gambar
+1,CF-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,,"QB-1045, PH-1442, PX-1442, JP-1445",gambar/01_CF-1442_1.png
+2,CF-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,,"QB-3260, PH-2660, PX-2660, JP-2660",gambar/02_CF-2660_1.png
+3,CFX-1450,Bracket dinding lengan ayun (full motion),200 × 200,14–50,±15°,30,10,"67 × 29,5 × 24 cm",12.1,12.6,produk,,QBX-1045,gambar/03_CFX-1450_1.png
+4,CFX-1455,Bracket dinding lengan ayun (full motion),400 × 400,14–55,±15°,30,10,"67 × 29,5 × 24 cm",13.8,14.3,produk,,QBX-3260,gambar/04_CFX-1455_1.png
+5,SB-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,,"FB-1045, PX-1045",gambar/05_SB-1442_1.png
+6,TB-1042,Bracket dinding tetap (fixed),200 × 200,14–42,,30,20,"49,5 × 31 × 20,5 cm",7.8,8.8,produk,,,gambar/06_TB-1042_1.png
+7,TB-2060,Bracket dinding tetap (fixed),400 × 400,26–60,,35,20,"53,5 × 49,5 × 20,5 cm",13.8,14.8,produk,,,gambar/07_TB-2060_1.png
+8,QB-1045,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,kotak kemasan,QUALITY,"CF-1442, PH-1442, PX-1442, JP-1445",gambar/08_QB-1045_1.png
+9,QB-3260,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,kotak kemasan,QUALITY,"CF-2660, PH-2660, PX-2660, JP-2660",gambar/09_QB-3260_1.png
+10,QBX-1045,Bracket dinding lengan ayun (full motion),200 × 200,14–50,±15°,30,10,"67 × 29,5 × 24 cm",12.1,12.6,kotak kemasan,QUALITY,CFX-1450,gambar/10_QBX-1045_1.jpg
+11,QBX-3260,Bracket dinding lengan ayun (full motion),400 × 400,14–55,±15°,30,10,"67 × 29,5 × 24 cm",13.8,14.3,kotak kemasan,QUALITY,CFX-1455,gambar/11_QBX-3260_1.jpg
+12,FB-1045,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,,"SB-1442, PX-1045",gambar/12_FB-1045_1.png
+13,PH-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,,"CF-1442, QB-1045, PX-1442, JP-1445",gambar/13_PH-1442_1.jpg
+14,PH-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,,"CF-2660, QB-3260, PX-2660, JP-2660",gambar/14_PH-2660_1.jpg
+15,PX-1442,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,kotak kemasan,POLAX,"CF-1442, QB-1045, PH-1442, JP-1445",gambar/15_PX-1442_1.png
+16,PX-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,kotak kemasan,POLAX,"CF-2660, QB-3260, PH-2660, JP-2660",gambar/16_PX-2660_1.png
+17,PX-1045,Bracket dinding miring (tilt),200 × 200,14–42,±15°,30,20,"50 × 27,5 × 24 cm",12.5,13.5,produk,,"SB-1442, FB-1045",gambar/17_PX-1045_1.png
+18,JP-1445,Bracket dinding miring (tilt),200 × 200,14–42,±15°,40,20,"52,5 × 37 × 23,5 cm",13.7,14.1,produk,,"CF-1442, QB-1045, PH-1442, PX-1442",gambar/18_JP-1445_1.jpg
+19,JP-2660,Bracket dinding miring (tilt),400 × 400,26–60,±15°,40,10,"48,5 × 25,5 × 24,5 cm",8.5,9.1,produk,,"CF-2660, QB-3260, PH-2660, PX-2660",gambar/19_JP-2660_1.jpg
+20,AVA1500-60-1P,Stand TV beroda (trolley),600 × 400,32–80,,45.5,1,94 × 62 × 13 cm,16.1,17.1,produk,,,gambar/20_AVA1500-60-1P_1.png
+21,AV-1500,Stand TV beroda (trolley),600 × 400,32–65,,45,1,144 × 36 × 8 cm,10,11,produk,,,gambar/21_AV-1500_1.png
+22,AV-1700,Stand TV beroda (trolley),600 × 400,32–70,,55,1,147 × 55 × 6 cm,11,12,produk,,,gambar/22_AV-1700_1.png
+23,AV-1800,Stand TV beroda (trolley),600 × 900,42–100,,55,1,172 × 63 × 8 cm,21,22,produk,,,gambar/23_AV-1800_1.png

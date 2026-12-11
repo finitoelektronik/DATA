@@ -130,12 +130,21 @@ for r in range(3, ws.max_row + 1):
         'merek_di_kemasan': MEREK_KEMASAN.get(model),
     })
 
+# Model dengan parameter, kemasan, dan berat sama = jenis yang sama, beda merek (konfirmasi pengguna 11 Des 2026)
+grup = {}
+for p in rows:
+    k = (p['parameter_detail'], p['isi_per_karton'], p['ukuran_karton_luar'], p['berat_bersih_karton_kg'], p['berat_kotor_karton_kg'])
+    grup.setdefault(k, []).append(p['model'])
+for p in rows:
+    k = (p['parameter_detail'], p['isi_per_karton'], p['ukuran_karton_luar'], p['berat_bersih_karton_kg'], p['berat_kotor_karton_kg'])
+    p['jenis_sama_beda_merek'] = [m for m in grup[k] if m != p['model']]
+
 json.dump({'sumber': 'TV_BRACKET_TABLE_2026_Indo.xlsx', 'jumlah_produk': len(rows), 'produk': rows},
           open(OUT + '/produk_bracket.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 cols = ['no', 'model', 'kategori', 'vesa_mm', 'ukuran_layar_inci', 'kemiringan', 'beban_maks_kg', 'isi_per_karton',
-        'ukuran_karton_luar', 'berat_bersih_karton_kg', 'berat_kotor_karton_kg', 'jenis_gambar', 'merek_di_kemasan', 'gambar']
+        'ukuran_karton_luar', 'berat_bersih_karton_kg', 'berat_kotor_karton_kg', 'jenis_gambar', 'merek_di_kemasan', 'jenis_sama_beda_merek', 'gambar']
 with open(OUT + '/produk_bracket.csv', 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.writer(f); w.writerow(cols)
     for p in rows:
-        w.writerow([' | '.join(p[c]) if c == 'gambar' else ('' if p[c] is None else p[c]) for c in cols])
+        w.writerow([', '.join(p[c]) if c == 'jenis_sama_beda_merek' else ' | '.join(p[c]) if c == 'gambar' else ('' if p[c] is None else p[c]) for c in cols])
 print(len(rows), 'produk')

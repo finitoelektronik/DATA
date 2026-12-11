@@ -28,7 +28,13 @@
         "gambar/01_CF-1442_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "QB-1045",
+        "PH-1442",
+        "PX-1442",
+        "JP-1445"
+      ]
     },
     {
       "no": 2,
@@ -56,7 +62,13 @@
         "gambar/02_CF-2660_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "QB-3260",
+        "PH-2660",
+        "PX-2660",
+        "JP-2660"
+      ]
     },
     {
       "no": 3,
@@ -84,7 +96,10 @@
         "gambar/03_CFX-1450_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "QBX-1045"
+      ]
     },
     {
       "no": 4,
@@ -112,7 +127,10 @@
         "gambar/04_CFX-1455_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "QBX-3260"
+      ]
     },
     {
       "no": 5,
@@ -140,7 +158,11 @@
         "gambar/05_SB-1442_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "FB-1045",
+        "PX-1045"
+      ]
     },
     {
       "no": 6,
@@ -168,7 +190,8 @@
         "gambar/06_TB-1042_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": []
     },
     {
       "no": 7,
@@ -196,7 +219,8 @@
         "gambar/07_TB-2060_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": []
     },
     {
       "no": 8,
@@ -224,7 +248,13 @@
         "gambar/08_QB-1045_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY"
+      "merek_di_kemasan": "QUALITY",
+      "jenis_sama_beda_merek": [
+        "CF-1442",
+        "PH-1442",
+        "PX-1442",
+        "JP-1445"
+      ]
     },
     {
       "no": 9,
@@ -252,7 +282,13 @@
         "gambar/09_QB-3260_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY"
+      "merek_di_kemasan": "QUALITY",
+      "jenis_sama_beda_merek": [
+        "CF-2660",
+        "PH-2660",
+        "PX-2660",
+        "JP-2660"
+      ]
     },
     {
       "no": 10,
@@ -280,7 +316,10 @@
         "gambar/10_QBX-1045_1.jpg"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY"
+      "merek_di_kemasan": "QUALITY",
+      "jenis_sama_beda_merek": [
+        "CFX-1450"
+      ]
     },
     {
       "no": 11,
@@ -308,7 +347,10 @@
         "gambar/11_QBX-3260_1.jpg"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY"
+      "merek_di_kemasan": "QUALITY",
+      "jenis_sama_beda_merek": [
+        "CFX-1455"
+      ]
     },
     {
       "no": 12,
@@ -336,7 +378,11 @@
         "gambar/12_FB-1045_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "SB-1442",
+        "PX-1045"
+      ]
     },
     {
       "no": 13,
@@ -364,7 +410,13 @@
         "gambar/13_PH-1442_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "CF-1442",
+        "QB-1045",
+        "PX-1442",
+        "JP-1445"
+      ]
     },
     {
       "no": 14,
@@ -392,7 +444,13 @@
         "gambar/14_PH-2660_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "CF-2660",
+        "QB-3260",
+        "PX-2660",
+        "JP-2660"
+      ]
     },
     {
       "no": 15,
@@ -420,7 +478,13 @@
         "gambar/15_PX-1442_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "POLAX"
+      "merek_di_kemasan": "POLAX",
+      "jenis_sama_beda_merek": [
+        "CF-1442",
+        "QB-1045",
+        "PH-1442",
+        "JP-1445"
+      ]
     },
     {
       "no": 16,
@@ -448,7 +512,13 @@
         "gambar/16_PX-2660_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "POLAX"
+      "merek_di_kemasan": "POLAX",
+      "jenis_sama_beda_merek": [
+        "CF-2660",
+        "QB-3260",
+        "PH-2660",
+        "JP-2660"
+      ]
     },
     {
       "no": 17,
@@ -476,7 +546,11 @@
         "gambar/17_PX-1045_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "SB-1442",
+        "FB-1045"
+      ]
     },
     {
       "no": 18,
@@ -504,7 +578,13 @@
         "gambar/18_JP-1445_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "CF-1442",
+        "QB-1045",
+        "PH-1442",
+        "PX-1442"
+      ]
     },
     {
       "no": 19,
@@ -532,7 +612,13 @@
         "gambar/19_JP-2660_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": [
+        "CF-2660",
+        "QB-3260",
+        "PH-2660",
+        "PX-2660"
+      ]
     },
     {
       "no": 20,
@@ -560,7 +646,8 @@
         "gambar/20_AVA1500-60-1P_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": []
     },
     {
       "no": 21,
@@ -588,7 +675,8 @@
         "gambar/21_AV-1500_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": []
     },
     {
       "no": 22,
@@ -616,7 +704,8 @@
         "gambar/22_AV-1700_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": []
     },
     {
       "no": 23,
@@ -644,7 +733,8 @@
         "gambar/23_AV-1800_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null
+      "merek_di_kemasan": null,
+      "jenis_sama_beda_merek": []
     }
   ]
 }
