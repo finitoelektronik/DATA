@@ -20,6 +20,7 @@ Tempat semua data dan dokumen yang pernah dikirim pengguna. **Aturan kerja ada d
 
 | Folder | Isi | Status |
 |---|---|---|
+| `dokumen/antena/Tabel_Parameter_Antena_TV_ID.xlsx` | Terjemahan Bahasa Indonesia dari `TV_ANTENNA_TABLE.xlsx` (23 baris, plus kolom Merek dan sheet Catatan). Data diambil dari isi Excel yang dibaca di sesi "Data antena". Kolom Gambar masih kosong. | Siap pakai; foto menyusul setelah Excel asli tersimpan |
 | `dokumen/antena/` | `Data_Antena_Finito.pdf`, `Katalog_Antena_Finito.pdf` | **Sementara.** Daftar model diambil dari listing Tokopedia (data luar), bukan dari Excel pabrik. Perlu dibuat ulang setelah Excel tersimpan. |
 | `dokumen/rice-cooker-RC-002/` | `Brosur_Finito_RC-002.pdf` (ID, versi disetujui), `Manual_Finito_RC-002_EN.pdf` (EN, untuk pabrik) | Final |
 | `dokumen/rice-cooker-RC-002/sumber/` | HTML brosur ID & EN, foto produk, logo Finito, `build.js` (render ke PDF dengan Playwright: `node build.js brosur.html ../Brosur_Finito_RC-002.pdf`) | Sumber |
