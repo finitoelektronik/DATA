@@ -4,6 +4,8 @@
   "produk": [
     {
       "no": 1,
+      "merek": "Finito",
+      "sumber_merek": "pengguna",
       "model": "CF-1442",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -28,7 +30,6 @@
         "gambar/01_CF-1442_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "QB-1045",
         "PH-1442",
@@ -38,6 +39,8 @@
     },
     {
       "no": 2,
+      "merek": "Finito",
+      "sumber_merek": "pengguna",
       "model": "CF-2660",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "400 × 400",
@@ -62,7 +65,6 @@
         "gambar/02_CF-2660_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "QB-3260",
         "PH-2660",
@@ -72,6 +74,8 @@
     },
     {
       "no": 3,
+      "merek": "Finito",
+      "sumber_merek": "awalan CF (dianggap sama dengan CF)",
       "model": "CFX-1450",
       "kategori": "Bracket dinding lengan ayun (full motion)",
       "vesa_mm": "200 × 200",
@@ -96,13 +100,14 @@
         "gambar/03_CFX-1450_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "QBX-1045"
       ]
     },
     {
       "no": 4,
+      "merek": "Finito",
+      "sumber_merek": "awalan CF (dianggap sama dengan CF)",
       "model": "CFX-1455",
       "kategori": "Bracket dinding lengan ayun (full motion)",
       "vesa_mm": "400 × 400",
@@ -127,13 +132,14 @@
         "gambar/04_CFX-1455_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "QBX-3260"
       ]
     },
     {
       "no": 5,
+      "merek": "Finito",
+      "sumber_merek": "pengguna",
       "model": "SB-1442",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -158,7 +164,6 @@
         "gambar/05_SB-1442_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "FB-1045",
         "PX-1045"
@@ -166,6 +171,8 @@
     },
     {
       "no": 6,
+      "merek": "Finito",
+      "sumber_merek": "pengguna",
       "model": "TB-1042",
       "kategori": "Bracket dinding tetap (fixed)",
       "vesa_mm": "200 × 200",
@@ -190,11 +197,12 @@
         "gambar/06_TB-1042_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": []
     },
     {
       "no": 7,
+      "merek": "Finito",
+      "sumber_merek": "pengguna",
       "model": "TB-2060",
       "kategori": "Bracket dinding tetap (fixed)",
       "vesa_mm": "400 × 400",
@@ -219,11 +227,12 @@
         "gambar/07_TB-2060_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": []
     },
     {
       "no": 8,
+      "merek": "Quality",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "QB-1045",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -248,7 +257,6 @@
         "gambar/08_QB-1045_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY",
       "jenis_sama_beda_merek": [
         "CF-1442",
         "PH-1442",
@@ -258,6 +266,8 @@
     },
     {
       "no": 9,
+      "merek": "Quality",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "QB-3260",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "400 × 400",
@@ -282,7 +292,6 @@
         "gambar/09_QB-3260_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY",
       "jenis_sama_beda_merek": [
         "CF-2660",
         "PH-2660",
@@ -292,6 +301,8 @@
     },
     {
       "no": 10,
+      "merek": "Quality",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "QBX-1045",
       "kategori": "Bracket dinding lengan ayun (full motion)",
       "vesa_mm": "200 × 200",
@@ -316,13 +327,14 @@
         "gambar/10_QBX-1045_1.jpg"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY",
       "jenis_sama_beda_merek": [
         "CFX-1450"
       ]
     },
     {
       "no": 11,
+      "merek": "Quality",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "QBX-3260",
       "kategori": "Bracket dinding lengan ayun (full motion)",
       "vesa_mm": "400 × 400",
@@ -347,13 +359,14 @@
         "gambar/11_QBX-3260_1.jpg"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "QUALITY",
       "jenis_sama_beda_merek": [
         "CFX-1455"
       ]
     },
     {
       "no": 12,
+      "merek": "First by quality",
+      "sumber_merek": "pengguna",
       "model": "FB-1045",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -378,7 +391,6 @@
         "gambar/12_FB-1045_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "SB-1442",
         "PX-1045"
@@ -386,6 +398,8 @@
     },
     {
       "no": 13,
+      "merek": "Phoenix",
+      "sumber_merek": "pengguna",
       "model": "PH-1442",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -410,7 +424,6 @@
         "gambar/13_PH-1442_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "CF-1442",
         "QB-1045",
@@ -420,6 +433,8 @@
     },
     {
       "no": 14,
+      "merek": "Phoenix",
+      "sumber_merek": "pengguna",
       "model": "PH-2660",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "400 × 400",
@@ -444,7 +459,6 @@
         "gambar/14_PH-2660_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "CF-2660",
         "QB-3260",
@@ -454,6 +468,8 @@
     },
     {
       "no": 15,
+      "merek": "Polax",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "PX-1442",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -478,7 +494,6 @@
         "gambar/15_PX-1442_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "POLAX",
       "jenis_sama_beda_merek": [
         "CF-1442",
         "QB-1045",
@@ -488,6 +503,8 @@
     },
     {
       "no": 16,
+      "merek": "Polax",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "PX-2660",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "400 × 400",
@@ -512,7 +529,6 @@
         "gambar/16_PX-2660_1.png"
       ],
       "jenis_gambar": "kotak kemasan",
-      "merek_di_kemasan": "POLAX",
       "jenis_sama_beda_merek": [
         "CF-2660",
         "QB-3260",
@@ -522,6 +538,8 @@
     },
     {
       "no": 17,
+      "merek": "Polax",
+      "sumber_merek": "gambar kotak kemasan",
       "model": "PX-1045",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -546,7 +564,6 @@
         "gambar/17_PX-1045_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "SB-1442",
         "FB-1045"
@@ -554,6 +571,8 @@
     },
     {
       "no": 18,
+      "merek": "Jupiter",
+      "sumber_merek": "pengguna",
       "model": "JP-1445",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "200 × 200",
@@ -578,7 +597,6 @@
         "gambar/18_JP-1445_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "CF-1442",
         "QB-1045",
@@ -588,6 +606,8 @@
     },
     {
       "no": 19,
+      "merek": "Jupiter",
+      "sumber_merek": "pengguna",
       "model": "JP-2660",
       "kategori": "Bracket dinding miring (tilt)",
       "vesa_mm": "400 × 400",
@@ -612,7 +632,6 @@
         "gambar/19_JP-2660_1.jpg"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": [
         "CF-2660",
         "QB-3260",
@@ -622,6 +641,8 @@
     },
     {
       "no": 20,
+      "merek": "Quality",
+      "sumber_merek": "pengguna",
       "model": "AVA1500-60-1P",
       "kategori": "Stand TV beroda (trolley)",
       "vesa_mm": "600 × 400",
@@ -646,11 +667,12 @@
         "gambar/20_AVA1500-60-1P_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": []
     },
     {
       "no": 21,
+      "merek": "Quality",
+      "sumber_merek": "pengguna",
       "model": "AV-1500",
       "kategori": "Stand TV beroda (trolley)",
       "vesa_mm": "600 × 400",
@@ -675,11 +697,12 @@
         "gambar/21_AV-1500_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": []
     },
     {
       "no": 22,
+      "merek": "Quality",
+      "sumber_merek": "pengguna",
       "model": "AV-1700",
       "kategori": "Stand TV beroda (trolley)",
       "vesa_mm": "600 × 400",
@@ -704,11 +727,12 @@
         "gambar/22_AV-1700_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": []
     },
     {
       "no": 23,
+      "merek": "Quality",
+      "sumber_merek": "pengguna",
       "model": "AV-1800",
       "kategori": "Stand TV beroda (trolley)",
       "vesa_mm": "600 × 900",
@@ -733,7 +757,6 @@
         "gambar/23_AV-1800_1.png"
       ],
       "jenis_gambar": "produk",
-      "merek_di_kemasan": null,
       "jenis_sama_beda_merek": []
     }
   ]

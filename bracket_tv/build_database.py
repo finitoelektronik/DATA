@@ -91,8 +91,19 @@ KAT = {
     'AV-1700': 'Stand TV beroda (trolley)', 'AV-1800': 'Stand TV beroda (trolley)',
 }
 GAMBAR_KEMASAN = {'QB-1045', 'QB-3260', 'QBX-1045', 'QBX-3260', 'PX-1442', 'PX-2660'}
-MEREK_KEMASAN = {'QB-1045': 'QUALITY', 'QB-3260': 'QUALITY', 'QBX-1045': 'QUALITY', 'QBX-3260': 'QUALITY',
-                 'PX-1442': 'POLAX', 'PX-2660': 'POLAX'}
+
+# Merek per awalan model (urutan penting: awalan lebih panjang dulu)
+#  - dari pengguna 11 Des 2026: CF/SB/TB = Finito, PH = Phoenix, FB = First by quality, JP = Jupiter, AV = Quality
+#  - dari gambar kotak kemasan: QB/QBX = Quality, PX = Polax
+#  - CFX diikutkan ke Finito (awalan CF)
+MEREK = [('CFX', 'Finito', 'awalan CF (dianggap sama dengan CF)'), ('CF', 'Finito', 'pengguna'),
+         ('SB', 'Finito', 'pengguna'), ('TB', 'Finito', 'pengguna'), ('PH', 'Phoenix', 'pengguna'),
+         ('FB', 'First by quality', 'pengguna'), ('JP', 'Jupiter', 'pengguna'), ('AV', 'Quality', 'pengguna'),
+         ('QB', 'Quality', 'gambar kotak kemasan'), ('PX', 'Polax', 'gambar kotak kemasan')]
+def merek(model):
+    for awal, m, src in MEREK:
+        if model.startswith(awal): return m, src
+    return None, None
 
 def ukuran(s):
     p = [float(x) for x in re.sub(r'cm$', '', s).split('*')]
@@ -116,7 +127,7 @@ for r in range(3, ws.max_row + 1):
         dst = f'{r-2:02d}_{slug}_{i}{os.path.splitext(fn)[1].replace(".jpeg", ".jpg")}'
         open(f'{OUT}/gambar/{dst}', 'wb').write(media[fn]); files.append('gambar/' + dst)
     rows.append({
-        'no': g('A'), 'model': model, 'kategori': KAT.get(model),
+        'no': g('A'), 'merek': merek(model)[0], 'sumber_merek': merek(model)[1], 'model': model, 'kategori': KAT.get(model),
         'vesa_mm': f'{va} × {vb}', 'vesa_maks_lebar_mm': va, 'vesa_maks_tinggi_mm': vb,
         'ukuran_layar_inci': f'{sa}–{sb}', 'layar_min_inci': sa, 'layar_maks_inci': sb,
         'kemiringan': pr.get('tilt'),
@@ -127,7 +138,6 @@ for r in range(3, ws.max_row + 1):
         'berat_bersih_karton_kg': g('G'), 'berat_kotor_karton_kg': g('H'),
         'gambar': files,
         'jenis_gambar': 'kotak kemasan' if model in GAMBAR_KEMASAN else 'produk',
-        'merek_di_kemasan': MEREK_KEMASAN.get(model),
     })
 
 # Model dengan parameter, kemasan, dan berat sama = jenis yang sama, beda merek (konfirmasi pengguna 11 Des 2026)
@@ -141,8 +151,8 @@ for p in rows:
 
 json.dump({'sumber': 'TV_BRACKET_TABLE_2026_Indo.xlsx', 'jumlah_produk': len(rows), 'produk': rows},
           open(OUT + '/produk_bracket.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-cols = ['no', 'model', 'kategori', 'vesa_mm', 'ukuran_layar_inci', 'kemiringan', 'beban_maks_kg', 'isi_per_karton',
-        'ukuran_karton_luar', 'berat_bersih_karton_kg', 'berat_kotor_karton_kg', 'jenis_gambar', 'merek_di_kemasan', 'jenis_sama_beda_merek', 'gambar']
+cols = ['no', 'merek', 'model', 'kategori', 'vesa_mm', 'ukuran_layar_inci', 'kemiringan', 'beban_maks_kg', 'isi_per_karton',
+        'ukuran_karton_luar', 'berat_bersih_karton_kg', 'berat_kotor_karton_kg', 'jenis_gambar', 'sumber_merek', 'jenis_sama_beda_merek', 'gambar']
 with open(OUT + '/produk_bracket.csv', 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.writer(f); w.writerow(cols)
     for p in rows:

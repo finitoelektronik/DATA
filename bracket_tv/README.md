@@ -40,20 +40,31 @@ Satuan berat juga tidak tertulis, dianggap **kg**.
 Kategori ditentukan dari gambar dan parameter; tidak tertulis di file asli.
 
 ## Merek
-- **Tidak ada kolom merek dan harga di file asli.** Dari gambar kotak: QB-1045/QB-3260/QBX = **QUALITY**, PX-1442/PX-2660 = **POLAX**.
-  Merek model lain (CF, CFX, SB, TB, FB, PH, JP, AV) belum diketahui.
+Di file asli tidak ada kolom merek dan harga. Merek di database (kolom `merek`, sumbernya di `sumber_merek`):
+
+| Merek | Awalan model | Model | Sumber |
+|---|---|---|---|
+| **Finito** | CF, CFX, SB, TB | CF-1442, CF-2660, CFX-1450, CFX-1455, SB-1442, TB-1042, TB-2060 | pengguna, 11 Des 2026 (CFX ikut awalan CF) |
+| **Quality** | QB, QBX, AV | QB-1045, QB-3260, QBX-1045, QBX-3260, AVA1500-60-1P, AV-1500, AV-1700, AV-1800 | AV: pengguna · QB/QBX: gambar kotak kemasan |
+| **Phoenix** | PH | PH-1442, PH-2660 | pengguna |
+| **Polax** | PX | PX-1442, PX-2660, PX-1045 | gambar kotak kemasan |
+| **Jupiter** | JP | JP-1445, JP-2660 | pengguna |
+| **First by quality** | FB | FB-1045 | pengguna |
 
 ## Jenis sama, beda merek
 Model di bawah ini **jenis yang sama, hanya beda merek** (dikonfirmasi pengguna, 11 Des 2026).
 Parameter, isi karton, ukuran karton, dan beratnya sama persis. Di database tercatat di kolom `jenis_sama_beda_merek`.
 
-| Jenis | Model (merek berbeda) |
-|---|---|
-| Tilt, VESA 200 × 200, 14–42″, 40 kg | CF-1442 · QB-1045 (QUALITY) · PH-1442 · PX-1442 (POLAX) · JP-1445 |
-| Tilt, VESA 400 × 400, 26–60″, 40 kg | CF-2660 · QB-3260 (QUALITY) · PH-2660 · PX-2660 (POLAX) · JP-2660 |
-| Full motion, VESA 200 × 200, 14–50″, 30 kg | CFX-1450 · QBX-1045 (QUALITY) |
-| Full motion, VESA 400 × 400, 14–55″, 30 kg | CFX-1455 · QBX-3260 (QUALITY) |
-| Tilt, VESA 200 × 200, 14–42″, 30 kg | SB-1442 · FB-1045 · PX-1045 |
+| Jenis | Finito | Quality | Phoenix | Polax | Jupiter | First by quality |
+|---|---|---|---|---|---|---|
+| Tilt, VESA 200 × 200, 14–42″, 40 kg | CF-1442 | QB-1045 | PH-1442 | PX-1442 | JP-1445 | – |
+| Tilt, VESA 400 × 400, 26–60″, 40 kg | CF-2660 | QB-3260 | PH-2660 | PX-2660 | JP-2660 | – |
+| Full motion, VESA 200 × 200, 14–50″, 30 kg | CFX-1450 | QBX-1045 | – | – | – | – |
+| Full motion, VESA 400 × 400, 14–55″, 30 kg | CFX-1455 | QBX-3260 | – | – | – | – |
+| Tilt, VESA 200 × 200, 14–42″, 30 kg | SB-1442 | – | – | PX-1045 | – | FB-1045 |
+| Fixed, VESA 200 × 200, 14–42″, 30 kg | TB-1042 | – | – | – | – | – |
+| Fixed, VESA 400 × 400, 26–60″, 35 kg | TB-2060 | – | – | – | – | – |
+| Stand TV beroda (4 tipe AV) | – | AVA1500-60-1P, AV-1500, AV-1700, AV-1800 | – | – | – | – |
 
 Karena jenisnya sama, wajar kalau beberapa model memakai foto produk yang sama.
 
