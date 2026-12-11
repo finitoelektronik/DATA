@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Buku Petunjuk Rice Cooker Finito RC-002</title>
+<style>
+  @page { size: A5; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, "DejaVu Sans", sans-serif; color: #1d2430; font-size: 9.2pt; line-height: 1.45; }
+  .page { width: 148mm; height: 210mm; padding: 13mm 12mm 14mm; position: relative; page-break-after: always; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  .foot { position: absolute; bottom: 7mm; left: 12mm; right: 12mm; display: flex; justify-content: space-between; font-size: 7pt; color: #7a8494; border-top: 0.3mm solid #d9dee6; padding-top: 2mm; }
+  h1 { font-size: 15pt; margin: 0 0 4mm; color: #b3121b; letter-spacing: -0.2pt; }
+  h2 { font-size: 11pt; margin: 5mm 0 2mm; color: #1d2430; }
+  p { margin: 0 0 2.5mm; }
+  ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+  li { margin-bottom: 1.3mm; }
+  .ph { background: #fff1a8; padding: 0 1mm; border-radius: 1mm; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 4mm; font-size: 8.6pt; }
+  th, td { border: 0.3mm solid #d9dee6; padding: 1.6mm 2mm; text-align: left; vertical-align: top; }
+  th { background: #f3f5f8; font-weight: 600; }
+  .box { border-radius: 2mm; padding: 3mm 3.5mm; margin: 0 0 3mm; }
+  .warn { background: #fdecec; border-left: 1.2mm solid #b3121b; }
+  .note { background: #eef4fb; border-left: 1.2mm solid #2f6db5; }
+  .box b.t { display: block; margin-bottom: 1mm; }
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li { counter-increment: s; position: relative; padding-left: 8mm; margin-bottom: 2.4mm; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 5.5mm; height: 5.5mm; border-radius: 50%; background: #b3121b; color: #fff; font-weight: 700; font-size: 8pt; display: flex; align-items: center; justify-content: center; }
+  /* cover */
+  .cover { background: #b3121b; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 18mm 14mm; }
+  .cover .brand { font-size: 26pt; font-weight: 800; letter-spacing: 2pt; }
+  .cover .title { font-size: 22pt; font-weight: 700; line-height: 1.15; margin-top: 6mm; }
+  .cover .model { display: inline-block; margin-top: 5mm; border: 0.5mm solid #fff; border-radius: 1.5mm; padding: 1.5mm 4mm; font-size: 12pt; font-weight: 700; letter-spacing: 1pt; }
+  .cover .sub { font-size: 10pt; opacity: .9; margin-top: 4mm; }
+  .cover .bottom { font-size: 8.5pt; opacity: .95; border-top: 0.3mm solid rgba(255,255,255,.5); padding-top: 3mm; }
+  .cover svg { align-self: center; }
+  .toc td { border: none; border-bottom: 0.3mm dotted #c4cad4; padding: 1.8mm 0; }
+  .toc td:last-child { text-align: right; width: 12mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div>
+    <div class="brand">FINITO</div>
+    <div class="title">Buku Petunjuk<br>Penggunaan<br>Rice Cooker</div>
+    <div class="model">MODEL RC-002</div>
+    <div class="sub">Memasak · Mengukus · Menghangatkan</div>
+  </div>
+  <svg width="70mm" height="62mm" viewBox="0 0 200 175" aria-hidden="true">
+    <ellipse cx="100" cy="40" rx="78" ry="22" fill="#fff" opacity=".95"/>
+    <rect x="92" y="10" width="16" height="10" rx="3" fill="#fff"/>
+    <path d="M22 48 Q22 150 40 155 L160 155 Q178 150 178 48 Z" fill="#fff"/>
+    <rect x="80" y="95" width="40" height="22" rx="4" fill="#b3121b" opacity=".85"/>
+    <circle cx="92" cy="106" r="3" fill="#fff"/><circle cx="108" cy="106" r="3" fill="#ffd34d"/>
+    <rect x="35" y="155" width="20" height="8" rx="2" fill="#fff"/><rect x="145" y="155" width="20" height="8" rx="2" fill="#fff"/>
+  </svg>
+  <div class="bottom">Bacalah buku petunjuk ini dengan saksama sebelum menggunakan produk, dan simpan untuk keperluan di kemudian hari.</div>
+</section>
+
+<!-- 2. INTRO + TOC -->
+<section class="page">
+  <h1>Terima Kasih</h1>
+  <p>Terima kasih telah memilih Rice Cooker <b>Finito RC-002</b>. Produk ini dirancang untuk memasak nasi dengan mudah, mengukus makanan, dan menjaga nasi tetap hangat secara otomatis.</p>
+  <p>Agar produk awet dan aman digunakan, ikuti seluruh petunjuk dalam buku ini.</p>
+  <h2>Daftar Isi</h2>
+  <table class="toc">
+    <tr><td>Petunjuk Keselamatan</td><td>3</td></tr>
+    <tr><td>Nama Bagian &amp; Spesifikasi</td><td>4</td></tr>
+    <tr><td>Sebelum Pemakaian Pertama</td><td>5</td></tr>
+    <tr><td>Cara Memasak Nasi</td><td>5</td></tr>
+    <tr><td>Takaran Beras &amp; Air</td><td>6</td></tr>
+    <tr><td>Cara Mengukus &amp; Menghangatkan</td><td>6</td></tr>
+    <tr><td>Perawatan &amp; Pembersihan</td><td>7</td></tr>
+    <tr><td>Masalah &amp; Cara Mengatasinya</td><td>8</td></tr>
+    <tr><td>Garansi &amp; Layanan Purna Jual</td><td>9</td></tr>
+  </table>
+  <div class="box note"><b class="t">Isi Kemasan</b>
+    1 unit rice cooker · 1 panci dalam (inner pot) · 1 sarangan kukus · 1 gelas takar · 1 centong nasi · 1 kabel listrik · 1 buku petunjuk &amp; kartu garansi
+  </div>
+  <div class="foot"><span>Finito RC-002</span><span>2</span></div>
+</section>
+
+<!-- 3. SAFETY -->
+<section class="page">
+  <h1>Petunjuk Keselamatan</h1>
+  <div class="box warn"><b class="t">⚠ PERINGATAN</b>Abaikan petunjuk ini dapat menyebabkan sengatan listrik, kebakaran, atau luka bakar.</div>
+  <ul>
+    <li>Pastikan tegangan listrik di rumah sesuai dengan tegangan pada label produk (<span class="ph">220 V / 50 Hz</span>).</li>
+    <li>Gunakan stopkontak tersendiri yang memiliki arde. Jangan memakai sambungan/terminal bersama alat bertenaga besar lainnya.</li>
+    <li>Jangan merendam badan rice cooker, kabel, atau steker ke dalam air atau cairan apa pun.</li>
+    <li>Jangan memegang steker atau mengoperasikan produk dengan tangan basah.</li>
+    <li>Jangan gunakan produk jika kabel atau steker rusak. Hubungi pusat servis resmi Finito untuk penggantian.</li>
+    <li>Hanya gunakan panci dalam bawaan. Jangan menyalakan rice cooker tanpa panci dalam atau dengan panci kosong.</li>
+    <li>Jangan menutup lubang uap. Jauhkan wajah dan tangan dari uap panas saat memasak dan membuka tutup.</li>
+    <li>Letakkan di permukaan datar, kering, dan tahan panas; jauhkan dari dinding, gorden, dan benda mudah terbakar.</li>
+    <li>Jauhkan dari jangkauan anak-anak. Produk ini tidak untuk dioperasikan oleh anak-anak atau orang yang kurang memahami cara penggunaannya tanpa pengawasan.</li>
+    <li>Cabut steker setelah selesai digunakan, sebelum dibersihkan, dan saat tidak digunakan dalam waktu lama. Cabut dengan memegang steker, bukan menarik kabel.</li>
+    <li>Jangan membongkar atau memperbaiki sendiri. Perbaikan hanya oleh teknisi resmi.</li>
+    <li>Produk ini untuk keperluan rumah tangga, bukan untuk penggunaan komersial.</li>
+  </ul>
+  <div class="foot"><span>Finito RC-002</span><span>3</span></div>
+</section>
+
+<!-- 4. PARTS + SPECS -->
+<section class="page">
+  <h1>Nama Bagian</h1>
+  <svg width="100%" height="72mm" viewBox="0 0 320 180" font-family="Inter, sans-serif" font-size="8" fill="#1d2430">
+    <ellipse cx="120" cy="45" rx="72" ry="20" fill="#e9ecf1" stroke="#7a8494"/>
+    <rect x="112" y="18" width="16" height="9" rx="3" fill="#c9ced8" stroke="#7a8494"/>
+    <circle cx="150" cy="40" r="3.5" fill="#fff" stroke="#7a8494"/>
+    <path d="M48 52 Q48 150 64 156 L176 156 Q192 150 192 52 Z" fill="#f6f7f9" stroke="#7a8494"/>
+    <rect x="100" y="96" width="40" height="24" rx="4" fill="#fff" stroke="#7a8494"/>
+    <circle cx="112" cy="104" r="2.6" fill="#ffb648"/><circle cx="128" cy="104" r="2.6" fill="#e5484d"/>
+    <rect x="114" y="110" width="12" height="6" rx="1.5" fill="#b3121b"/>
+    <rect x="186" y="128" width="10" height="10" rx="2" fill="#c9ced8" stroke="#7a8494"/>
+    <rect x="58" y="156" width="18" height="6" rx="2" fill="#c9ced8"/><rect x="164" y="156" width="18" height="6" rx="2" fill="#c9ced8"/>
+    <g stroke="#b3121b" stroke-width=".7">
+      <line x1="128" y1="22" x2="225" y2="14"/><line x1="153" y1="40" x2="225" y2="32"/>
+      <line x1="185" y1="50" x2="225" y2="50"/><line x1="190" y1="85" x2="225" y2="70"/>
+      <line x1="112" y1="104" x2="225" y2="90"/><line x1="128" y1="104" x2="225" y2="108"/>
+      <line x1="126" y1="113" x2="225" y2="126"/><line x1="196" y1="133" x2="225" y2="144"/>
+      <line x1="176" y1="160" x2="225" y2="162"/>
+    </g>
+    <text x="228" y="17">1 Pegangan tutup</text>
+    <text x="228" y="35">2 Lubang uap</text>
+    <text x="228" y="53">3 Tutup</text>
+    <text x="228" y="73">4 Badan rice cooker</text>
+    <text x="228" y="93">5 Lampu WARM (hangat)</text>
+    <text x="228" y="111">6 Lampu COOK (masak)</text>
+    <text x="228" y="129">7 Tuas COOK</text>
+    <text x="228" y="147">8 Soket kabel</text>
+    <text x="228" y="165">9 Kaki</text>
+  </svg>
+  <p style="font-size:8.3pt">Bagian dalam: <b>panci dalam</b> anti lengket dengan garis takaran, <b>elemen pemanas</b> di dasar badan, dan <b>sarangan kukus</b>.</p>
+  <h2>Spesifikasi</h2>
+  <table>
+    <tr><th style="width:42%">Model</th><td>RC-002</td></tr>
+    <tr><th>Tegangan / Frekuensi</th><td><span class="ph">220 V ~ 50 Hz</span></td></tr>
+    <tr><th>Daya memasak</th><td><span class="ph">… Watt</span></td></tr>
+    <tr><th>Daya menghangatkan</th><td><span class="ph">… Watt</span></td></tr>
+    <tr><th>Kapasitas</th><td><span class="ph">… Liter</span> (maks. <span class="ph">…</span> gelas takar beras)</td></tr>
+    <tr><th>Fungsi</th><td>Memasak nasi, mengukus, menghangatkan otomatis</td></tr>
+    <tr><th>No. SNI / Reg. K3L</th><td><span class="ph">…</span></td></tr>
+  </table>
+  <p style="font-size:7.5pt;color:#7a8494">Spesifikasi dapat berubah sewaktu-waktu untuk peningkatan kualitas tanpa pemberitahuan terlebih dahulu.</p>
+  <div class="foot"><span>Finito RC-002</span><span>4</span></div>
+</section>
+
+<!-- 5. FIRST USE + COOKING -->
+<section class="page">
+  <h1>Sebelum Pemakaian Pertama</h1>
+  <ol>
+    <li>Lepaskan semua plastik, stiker, dan bahan kemasan (termasuk dari dalam panci).</li>
+    <li>Cuci panci dalam, sarangan kukus, centong, dan gelas takar dengan air sabun, bilas, lalu keringkan.</li>
+    <li>Lap bagian dalam badan dan tutup dengan kain lembap.</li>
+    <li>Disarankan merebus air hingga ½ panci satu kali, lalu buang airnya, untuk menghilangkan bau baru.</li>
+  </ol>
+  <div class="box note">Pada pemakaian pertama mungkin timbul sedikit bau atau asap tipis. Hal ini normal dan akan hilang dengan sendirinya.</div>
+
+  <h1 style="margin-top:6mm">Cara Memasak Nasi</h1>
+  <ol class="steps">
+    <li><b>Takar beras</b> menggunakan gelas takar bawaan, lalu cuci beras di wadah terpisah hingga air cucian cukup jernih.</li>
+    <li><b>Masukkan beras ke panci dalam</b> dan tambahkan air sesuai garis takaran (lihat tabel halaman 6). Ratakan permukaan beras.</li>
+    <li><b>Lap bagian luar dan dasar panci</b> hingga kering. Pastikan tidak ada butiran nasi atau kotoran pada elemen pemanas.</li>
+    <li><b>Masukkan panci</b> ke dalam badan, putar sedikit agar dasar panci menempel rata pada elemen pemanas. Tutup rapat.</li>
+    <li><b>Hubungkan kabel</b> ke soket rice cooker terlebih dahulu, lalu ke stopkontak. Lampu WARM menyala.</li>
+    <li><b>Tekan tuas COOK</b> ke bawah. Lampu COOK menyala, proses memasak dimulai.</li>
+    <li>Setelah nasi matang, tuas naik otomatis dan rice cooker berpindah ke mode <b>WARM</b>.</li>
+    <li>Biarkan nasi <b>10–15 menit</b> dalam keadaan tertutup, lalu aduk perlahan dengan centong agar nasi pulen dan tidak menggumpal.</li>
+  </ol>
+  <div class="foot"><span>Finito RC-002</span><span>5</span></div>
+</section>
+
+<!-- 6. WATER TABLE + STEAM + WARM -->
+<section class="page">
+  <h1>Takaran Beras &amp; Air</h1>
+  <table>
+    <tr><th>Beras (gelas takar)</th><th>Garis air pada panci</th><th>Perkiraan hasil nasi</th></tr>
+    <tr><td>2</td><td>Garis 2</td><td>± 4 porsi</td></tr>
+    <tr><td>4</td><td>Garis 4</td><td>± 8 porsi</td></tr>
+    <tr><td>6</td><td>Garis 6</td><td>± 12 porsi</td></tr>
+    <tr><td><span class="ph">maks. …</span></td><td>Garis <span class="ph">…</span></td><td><span class="ph">…</span></td></tr>
+  </table>
+  <ul style="font-size:8.6pt">
+    <li>Untuk nasi lebih lembek, tambahkan sedikit air (± 1–2 mm di atas garis). Untuk nasi lebih pera, kurangi sedikit.</li>
+    <li>Beras baru (pulen) umumnya membutuhkan air sedikit lebih sedikit dibanding beras lama.</li>
+    <li>Jangan memasak melebihi garis MAX dan jangan kurang dari 2 gelas takar.</li>
+  </ul>
+
+  <h1 style="margin-top:3mm">Cara Mengukus</h1>
+  <ol class="steps">
+    <li>Isi panci dalam dengan air ± <span class="ph">… gelas takar</span> (jangan sampai menyentuh sarangan).</li>
+    <li>Letakkan makanan di atas sarangan kukus, lalu pasang sarangan di atas panci. Tutup rapat.</li>
+    <li>Tekan tuas COOK. Atur waktu mengukus sesuai jenis makanan dan periksa secara berkala.</li>
+    <li>Bila air habis, tuas naik otomatis ke WARM. Tambahkan air bila makanan belum matang.</li>
+    <li>Gunakan lap/sarung tangan saat mengangkat sarangan &mdash; uap dan sarangan sangat panas.</li>
+  </ol>
+
+  <h2 style="margin-top:3mm">Fungsi Menghangatkan (WARM)</h2>
+  <p>Setelah matang, nasi otomatis dijaga hangat selama steker terpasang. Hangatkan maks. <b>12 jam</b> dan jangan gunakan mode WARM untuk nasi yang sudah dingin.</p>
+  <div class="foot"><span>Finito RC-002</span><span>6</span></div>
+</section>
+
+<!-- 7. CARE -->
+<section class="page">
+  <h1>Perawatan &amp; Pembersihan</h1>
+  <div class="box warn">Selalu cabut steker dan tunggu rice cooker dingin sebelum dibersihkan.</div>
+  <h2>Panci dalam</h2>
+  <ul>
+    <li>Cuci dengan air sabun dan spons lembut. Jangan gunakan sabut kawat, amplas, atau pembersih abrasif agar lapisan anti lengket tidak rusak.</li>
+    <li>Rendam dengan air hangat jika ada kerak nasi, jangan dikerok dengan benda tajam.</li>
+    <li>Gunakan centong plastik/kayu, bukan sendok logam.</li>
+    <li>Jangan gunakan panci dalam di atas kompor atau microwave.</li>
+  </ul>
+  <h2>Badan, tutup &amp; elemen pemanas</h2>
+  <ul>
+    <li>Lap bagian luar dan dalam badan dengan kain lembap yang diperas, lalu keringkan. <b>Jangan disiram air.</b></li>
+    <li>Bersihkan sisa nasi/kerak pada elemen pemanas dengan kain kering atau amplas halus secara perlahan bila perlu. Kotoran pada elemen dapat membuat nasi tidak matang sempurna.</li>
+    <li>Bersihkan lubang uap dan bagian dalam tutup secara rutin dari sisa air/kerak.</li>
+  </ul>
+  <h2>Penyimpanan</h2>
+  <ul>
+    <li>Pastikan semua bagian kering sebelum disimpan.</li>
+    <li>Simpan di tempat kering, tidak lembap, dan terhindar dari sinar matahari langsung.</li>
+    <li>Jangan menggulung kabel terlalu kencang.</li>
+  </ul>
+  <div class="foot"><span>Finito RC-002</span><span>7</span></div>
+</section>
+
+<!-- 8. TROUBLESHOOTING -->
+<section class="page">
+  <h1>Masalah &amp; Cara Mengatasinya</h1>
+  <table>
+    <tr><th style="width:28%">Masalah</th><th style="width:34%">Kemungkinan penyebab</th><th>Cara mengatasi</th></tr>
+    <tr><td>Lampu tidak menyala / tidak panas</td><td>Steker tidak terpasang rapat; tidak ada aliran listrik</td><td>Pasang kabel dengan benar di kedua ujung; periksa stopkontak dan MCB.</td></tr>
+    <tr><td>Nasi tidak matang / keras</td><td>Air terlalu sedikit; panci tidak menempel rata; kotoran di elemen pemanas</td><td>Tambah air sesuai takaran; putar panci agar menempel; bersihkan elemen pemanas.</td></tr>
+    <tr><td>Nasi terlalu lembek</td><td>Air terlalu banyak</td><td>Kurangi air sedikit dari garis takaran.</td></tr>
+    <tr><td>Nasi gosong / kerak berlebihan</td><td>Beras kurang dicuci; nasi terlalu lama di mode WARM; panci tergores</td><td>Cuci beras hingga cukup jernih; aduk nasi setelah matang; hindari WARM terlalu lama.</td></tr>
+    <tr><td>Air meluap dari tutup</td><td>Air/beras melebihi batas MAX; beras kurang dicuci</td><td>Masak sesuai kapasitas; cuci beras lebih bersih.</td></tr>
+    <tr><td>Tuas COOK tidak bisa ditekan / langsung naik</td><td>Panci tidak terpasang; panci kosong; rice cooker masih panas</td><td>Pasang panci berisi; tunggu 10–15 menit agar dingin sebelum memasak lagi.</td></tr>
+    <tr><td>Nasi berbau di mode WARM</td><td>Nasi dihangatkan terlalu lama; tutup/panci kurang bersih</td><td>Hangatkan maks. 12 jam; bersihkan tutup dan lubang uap.</td></tr>
+  </table>
+  <div class="box note">Jika masalah tetap terjadi, hentikan pemakaian, cabut steker, dan hubungi pusat layanan resmi Finito. Jangan membongkar produk sendiri.</div>
+  <div class="foot"><span>Finito RC-002</span><span>8</span></div>
+</section>
+
+<!-- 9. WARRANTY -->
+<section class="page">
+  <h1>Garansi &amp; Layanan Purna Jual</h1>
+  <p>Produk ini bergaransi <span class="ph">… tahun</span> untuk <b>elemen pemanas</b> dan <span class="ph">… tahun</span> untuk <b>servis</b>, terhitung sejak tanggal pembelian.</p>
+  <h2>Syarat garansi</h2>
+  <ul>
+    <li>Kartu garansi diisi lengkap dan dicap toko, disertai bukti pembelian.</li>
+    <li>Kerusakan terjadi pada pemakaian normal sesuai buku petunjuk ini.</li>
+  </ul>
+  <h2>Garansi tidak berlaku apabila</h2>
+  <ul>
+    <li>Kerusakan akibat jatuh, benturan, terendam air, atau tegangan listrik tidak sesuai.</li>
+    <li>Produk dibongkar atau diperbaiki oleh pihak selain teknisi resmi Finito.</li>
+    <li>Kerusakan akibat bencana alam, kebakaran, serangga/binatang.</li>
+    <li>Kerusakan pada bagian aksesori dan bagian yang aus karena pemakaian (panci dalam tergores, centong, gelas takar, sarangan).</li>
+    <li>Produk digunakan untuk keperluan komersial.</li>
+  </ul>
+  <h2>Hubungi Kami</h2>
+  <table>
+    <tr><th style="width:35%">Layanan Purna Jual</th><td><span class="ph">nama &amp; alamat service center</span></td></tr>
+    <tr><th>Telepon / WhatsApp</th><td><span class="ph">…</span></td></tr>
+    <tr><th>Email</th><td><span class="ph">…</span></td></tr>
+  </table>
+  <p style="margin-top:4mm;font-size:8pt;color:#7a8494">Diimpor / diproduksi oleh: <span class="ph">nama &amp; alamat perusahaan</span></p>
+  <div class="foot"><span>Finito RC-002</span><span>9</span></div>
+</section>
+
+</body>
+</html>
