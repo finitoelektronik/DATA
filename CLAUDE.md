@@ -47,12 +47,20 @@ Peraturan ini berlaku untuk **semua perintah** yang dikerjakan di repo ini.
 - Harga sama untuk semua toko; deposit tidak bisa ditarik tunai; tempo perlu persetujuan SINOSURE.
 - Harga MD per produk **belum ada** di repo.
 
-### Antena (`data/antena/TV_ANTENNA_TABLE.xlsx`, belum tersimpan)
-- Merek: FINITO dan ELSTON. Kategori: Yagi outdoor, panel indoor dua pita (VHF+UHF), panel indoor pasif, dll.
-- Contoh dari tabel (dari screenshot sesi "Data antena"): ELSTON EL-77B / EL-77D / FAD-888LM 11–14 dBi UHF; FAD-N880 25–30 dBi UHF; FAD-S950 (booster) 22–28 dBi; FAD-750-2 ("UFO", tiang) 16–20 dBi, 470–806 MHz;
-  FAD-600/600Z/ID300 12–18 / 22–28 dBi, 174–230 & 470–860 MHz; FAD-25L / ELSTON-C600 0–5 dBi (pasif).
-- **Perhatian:** di Excel, posisi gambar pada baris 14–22 bergeser dari modelnya. Cocokkan foto dengan model secara manual.
-- Katalog/PDF antena di `dokumen/antena/` dibuat sebelum Excel ini tersedia; ganti datanya dengan Excel.
+### Antena (`data/antena/TV_ANTENNA_TABLE_2026.xlsx` → `data/antena/antena.csv`)
+- Excel berisi 23 baris: **20 antena** (12 FINITO, 8 ELSTON) + 3 produk lain (radio F-4250, hair dryer 01-HD, catok FNT-HC4).
+- Semua antena: impedansi 75 Ω. Gain & frekuensi per model ada di `antena.csv`.
+- Kategori (disusun dari parameter + foto, tidak tertulis di Excel):
+  Yagi outdoor (EL-77B, EL-77D, FAD-888LM, 11–14 dBi) · Outdoor "UFO" FAD-750-2 (16–20 dBi, 470–806 MHz) ·
+  Outdoor dengan rotor (FAD-S950 22–28 dBi, FAD-N880 25–30 dBi) · Panel dua pita VHF+UHF (FAD-600/600Z/ID300) ·
+  Panel aktif gain tinggi 22–28 dBi (FAD-25L PRO, C600 Pro, EL-101-2, F18C-2 ADK-01, EL-101-1, F16C) ·
+  Panel pasif 0–5 dBi (FAD-25L, ELSTON-C600) · Antena tipis (ES-40, ES-40M) · Antena mini (FAD AIR PRO 01).
+- Data yang kurang di Excel: FAD-888LM tanpa isi/karton, ukuran karton dan berat; ES-40/ES-40M tanpa ukuran color box;
+  satuan berat tidak tertulis (dianggap kg); nomor urut baris 22–25 semuanya tertulis 20.
+- Posisi gambar di Excel baris 14–22 tumpang tindih; pemetaan foto ke model sudah dicek manual di `ekstrak_excel.py` (PETA).
+- Foto FAD-750-2 memakai logo Elston, padahal nama modelnya FAD (FINITO). Perlu dikonfirmasi.
+- **Jangan pakai data Tokopedia** untuk antena: isinya berbeda dengan Excel pabrik (misalnya FAD-600 adalah panel, bukan yagi di tiang).
+- Harga MD per model **belum ada**.
 
 ### Rice cooker RC-002
 - Nama unit: Penanak Nasi Listrik Multi Fungsi. Panci dalam menyatu (tidak bisa dilepas).
