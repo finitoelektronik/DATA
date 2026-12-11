@@ -1,0 +1,650 @@
+{
+  "sumber": "TV_BRACKET_TABLE_2026_Indo.xlsx",
+  "jumlah_produk": 23,
+  "produk": [
+    {
+      "no": 1,
+      "model": "CF-1442",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "52,5 × 37 × 23,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.5,
+        "l_cm": 37.0,
+        "t_cm": 23.5
+      },
+      "berat_bersih_karton_kg": 13.7,
+      "berat_kotor_karton_kg": 14.1,
+      "gambar": [
+        "gambar/01_CF-1442_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 2,
+      "model": "CF-2660",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "26–60",
+      "layar_min_inci": 26,
+      "layar_maks_inci": 60,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 26–60 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "48,5 × 25,5 × 24,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 48.5,
+        "l_cm": 25.5,
+        "t_cm": 24.5
+      },
+      "berat_bersih_karton_kg": 8.5,
+      "berat_kotor_karton_kg": 9.1,
+      "gambar": [
+        "gambar/02_CF-2660_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 3,
+      "model": "CFX-1450",
+      "kategori": "Bracket dinding lengan ayun (full motion)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–50",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 50,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–50 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "67 × 29,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 67.0,
+        "l_cm": 29.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 12.1,
+      "berat_kotor_karton_kg": 12.6,
+      "gambar": [
+        "gambar/03_CFX-1450_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 4,
+      "model": "CFX-1455",
+      "kategori": "Bracket dinding lengan ayun (full motion)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "14–55",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 55,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 14–55 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "67 × 29,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 67.0,
+        "l_cm": 29.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 13.8,
+      "berat_kotor_karton_kg": 14.3,
+      "gambar": [
+        "gambar/04_CFX-1455_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 5,
+      "model": "SB-1442",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50 × 27,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.0,
+        "l_cm": 27.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 12.5,
+      "berat_kotor_karton_kg": 13.5,
+      "gambar": [
+        "gambar/05_SB-1442_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 6,
+      "model": "TB-1042",
+      "kategori": "Bracket dinding tetap (fixed)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": null,
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Beban maksimal: 30 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "49,5 × 31 × 20,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 49.5,
+        "l_cm": 31.0,
+        "t_cm": 20.5
+      },
+      "berat_bersih_karton_kg": 7.8,
+      "berat_kotor_karton_kg": 8.8,
+      "gambar": [
+        "gambar/06_TB-1042_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 7,
+      "model": "TB-2060",
+      "kategori": "Bracket dinding tetap (fixed)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "26–60",
+      "layar_min_inci": 26,
+      "layar_maks_inci": 60,
+      "kemiringan": null,
+      "beban_maks_kg": 35,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 26–60 inci; 3. Beban maksimal: 35 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "53,5 × 49,5 × 20,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 53.5,
+        "l_cm": 49.5,
+        "t_cm": 20.5
+      },
+      "berat_bersih_karton_kg": 13.8,
+      "berat_kotor_karton_kg": 14.8,
+      "gambar": [
+        "gambar/07_TB-2060_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 8,
+      "model": "QB-1045",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "52,5 × 37 × 23,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.5,
+        "l_cm": 37.0,
+        "t_cm": 23.5
+      },
+      "berat_bersih_karton_kg": 13.7,
+      "berat_kotor_karton_kg": 14.1,
+      "gambar": [
+        "gambar/08_QB-1045_1.png"
+      ],
+      "jenis_gambar": "kotak kemasan",
+      "merek_di_kemasan": "QUALITY"
+    },
+    {
+      "no": 9,
+      "model": "QB-3260",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "26–60",
+      "layar_min_inci": 26,
+      "layar_maks_inci": 60,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 26–60 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "48,5 × 25,5 × 24,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 48.5,
+        "l_cm": 25.5,
+        "t_cm": 24.5
+      },
+      "berat_bersih_karton_kg": 8.5,
+      "berat_kotor_karton_kg": 9.1,
+      "gambar": [
+        "gambar/09_QB-3260_1.png"
+      ],
+      "jenis_gambar": "kotak kemasan",
+      "merek_di_kemasan": "QUALITY"
+    },
+    {
+      "no": 10,
+      "model": "QBX-1045",
+      "kategori": "Bracket dinding lengan ayun (full motion)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–50",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 50,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–50 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "67 × 29,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 67.0,
+        "l_cm": 29.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 12.1,
+      "berat_kotor_karton_kg": 12.6,
+      "gambar": [
+        "gambar/10_QBX-1045_1.jpg"
+      ],
+      "jenis_gambar": "kotak kemasan",
+      "merek_di_kemasan": "QUALITY"
+    },
+    {
+      "no": 11,
+      "model": "QBX-3260",
+      "kategori": "Bracket dinding lengan ayun (full motion)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "14–55",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 55,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 14–55 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "67 × 29,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 67.0,
+        "l_cm": 29.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 13.8,
+      "berat_kotor_karton_kg": 14.3,
+      "gambar": [
+        "gambar/11_QBX-3260_1.jpg"
+      ],
+      "jenis_gambar": "kotak kemasan",
+      "merek_di_kemasan": "QUALITY"
+    },
+    {
+      "no": 12,
+      "model": "FB-1045",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50 × 27,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.0,
+        "l_cm": 27.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 12.5,
+      "berat_kotor_karton_kg": 13.5,
+      "gambar": [
+        "gambar/12_FB-1045_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 13,
+      "model": "PH-1442",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "52,5 × 37 × 23,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.5,
+        "l_cm": 37.0,
+        "t_cm": 23.5
+      },
+      "berat_bersih_karton_kg": 13.7,
+      "berat_kotor_karton_kg": 14.1,
+      "gambar": [
+        "gambar/13_PH-1442_1.jpg"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 14,
+      "model": "PH-2660",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "26–60",
+      "layar_min_inci": 26,
+      "layar_maks_inci": 60,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 26–60 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "48,5 × 25,5 × 24,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 48.5,
+        "l_cm": 25.5,
+        "t_cm": 24.5
+      },
+      "berat_bersih_karton_kg": 8.5,
+      "berat_kotor_karton_kg": 9.1,
+      "gambar": [
+        "gambar/14_PH-2660_1.jpg"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 15,
+      "model": "PX-1442",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "52,5 × 37 × 23,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.5,
+        "l_cm": 37.0,
+        "t_cm": 23.5
+      },
+      "berat_bersih_karton_kg": 13.7,
+      "berat_kotor_karton_kg": 14.1,
+      "gambar": [
+        "gambar/15_PX-1442_1.png"
+      ],
+      "jenis_gambar": "kotak kemasan",
+      "merek_di_kemasan": "POLAX"
+    },
+    {
+      "no": 16,
+      "model": "PX-2660",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "26–60",
+      "layar_min_inci": 26,
+      "layar_maks_inci": 60,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 26–60 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "48,5 × 25,5 × 24,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 48.5,
+        "l_cm": 25.5,
+        "t_cm": 24.5
+      },
+      "berat_bersih_karton_kg": 8.5,
+      "berat_kotor_karton_kg": 9.1,
+      "gambar": [
+        "gambar/16_PX-2660_1.png"
+      ],
+      "jenis_gambar": "kotak kemasan",
+      "merek_di_kemasan": "POLAX"
+    },
+    {
+      "no": 17,
+      "model": "PX-1045",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 30,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 30 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "50 × 27,5 × 24 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 50.0,
+        "l_cm": 27.5,
+        "t_cm": 24.0
+      },
+      "berat_bersih_karton_kg": 12.5,
+      "berat_kotor_karton_kg": 13.5,
+      "gambar": [
+        "gambar/17_PX-1045_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 18,
+      "model": "JP-1445",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "200 × 200",
+      "vesa_maks_lebar_mm": 200,
+      "vesa_maks_tinggi_mm": 200,
+      "ukuran_layar_inci": "14–42",
+      "layar_min_inci": 14,
+      "layar_maks_inci": 42,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 200 × 200 mm; 2. Ukuran layar: 14–42 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 20,
+      "ukuran_karton_luar": "52,5 × 37 × 23,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 52.5,
+        "l_cm": 37.0,
+        "t_cm": 23.5
+      },
+      "berat_bersih_karton_kg": 13.7,
+      "berat_kotor_karton_kg": 14.1,
+      "gambar": [
+        "gambar/18_JP-1445_1.jpg"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 19,
+      "model": "JP-2660",
+      "kategori": "Bracket dinding miring (tilt)",
+      "vesa_mm": "400 × 400",
+      "vesa_maks_lebar_mm": 400,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "26–60",
+      "layar_min_inci": 26,
+      "layar_maks_inci": 60,
+      "kemiringan": "±15°",
+      "beban_maks_kg": 40,
+      "parameter_detail": "1. VESA: 400 × 400 mm; 2. Ukuran layar: 26–60 inci; 3. Kemiringan (tilt): ±15°; 4. Beban maksimal: 40 kg",
+      "isi_per_karton": 10,
+      "ukuran_karton_luar": "48,5 × 25,5 × 24,5 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 48.5,
+        "l_cm": 25.5,
+        "t_cm": 24.5
+      },
+      "berat_bersih_karton_kg": 8.5,
+      "berat_kotor_karton_kg": 9.1,
+      "gambar": [
+        "gambar/19_JP-2660_1.jpg"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 20,
+      "model": "AVA1500-60-1P",
+      "kategori": "Stand TV beroda (trolley)",
+      "vesa_mm": "600 × 400",
+      "vesa_maks_lebar_mm": 600,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "32–80",
+      "layar_min_inci": 32,
+      "layar_maks_inci": 80,
+      "kemiringan": null,
+      "beban_maks_kg": 45.5,
+      "parameter_detail": "1. VESA: 600 × 400 mm; 2. Ukuran layar: 32–80 inci; 3. Beban maksimal: 45,5 kg",
+      "isi_per_karton": 1,
+      "ukuran_karton_luar": "94 × 62 × 13 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 94.0,
+        "l_cm": 62.0,
+        "t_cm": 13.0
+      },
+      "berat_bersih_karton_kg": 16.1,
+      "berat_kotor_karton_kg": 17.1,
+      "gambar": [
+        "gambar/20_AVA1500-60-1P_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 21,
+      "model": "AV-1500",
+      "kategori": "Stand TV beroda (trolley)",
+      "vesa_mm": "600 × 400",
+      "vesa_maks_lebar_mm": 600,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "32–65",
+      "layar_min_inci": 32,
+      "layar_maks_inci": 65,
+      "kemiringan": null,
+      "beban_maks_kg": 45,
+      "parameter_detail": "1. VESA: 600 × 400 mm; 2. Ukuran layar: 32–65 inci; 3. Beban maksimal: 45 kg",
+      "isi_per_karton": 1,
+      "ukuran_karton_luar": "144 × 36 × 8 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 144.0,
+        "l_cm": 36.0,
+        "t_cm": 8.0
+      },
+      "berat_bersih_karton_kg": 10,
+      "berat_kotor_karton_kg": 11,
+      "gambar": [
+        "gambar/21_AV-1500_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 22,
+      "model": "AV-1700",
+      "kategori": "Stand TV beroda (trolley)",
+      "vesa_mm": "600 × 400",
+      "vesa_maks_lebar_mm": 600,
+      "vesa_maks_tinggi_mm": 400,
+      "ukuran_layar_inci": "32–70",
+      "layar_min_inci": 32,
+      "layar_maks_inci": 70,
+      "kemiringan": null,
+      "beban_maks_kg": 55,
+      "parameter_detail": "1. VESA: 600 × 400 mm; 2. Ukuran layar: 32–70 inci; 3. Beban maksimal: 55 kg",
+      "isi_per_karton": 1,
+      "ukuran_karton_luar": "147 × 55 × 6 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 147.0,
+        "l_cm": 55.0,
+        "t_cm": 6.0
+      },
+      "berat_bersih_karton_kg": 11,
+      "berat_kotor_karton_kg": 12,
+      "gambar": [
+        "gambar/22_AV-1700_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    },
+    {
+      "no": 23,
+      "model": "AV-1800",
+      "kategori": "Stand TV beroda (trolley)",
+      "vesa_mm": "600 × 900",
+      "vesa_maks_lebar_mm": 600,
+      "vesa_maks_tinggi_mm": 900,
+      "ukuran_layar_inci": "42–100",
+      "layar_min_inci": 42,
+      "layar_maks_inci": 100,
+      "kemiringan": null,
+      "beban_maks_kg": 55,
+      "parameter_detail": "1. VESA: 600 × 900 mm; 2. Ukuran layar: 42–100 inci; 3. Beban maksimal: 55 kg",
+      "isi_per_karton": 1,
+      "ukuran_karton_luar": "172 × 63 × 8 cm",
+      "ukuran_karton_luar_cm": {
+        "p_cm": 172.0,
+        "l_cm": 63.0,
+        "t_cm": 8.0
+      },
+      "berat_bersih_karton_kg": 21,
+      "berat_kotor_karton_kg": 22,
+      "gambar": [
+        "gambar/23_AV-1800_1.png"
+      ],
+      "jenis_gambar": "produk",
+      "merek_di_kemasan": null
+    }
+  ]
+}
