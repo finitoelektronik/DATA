@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Instruction Manual – Finito Multifunction Rice Cooker RC-002</title>
+<style>
+  @page { size: 315mm 148mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #888; }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; color: #111; font-size: 6.8pt; line-height: 1.38;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 315mm; height: 148mm; background: #fff; position: relative; overflow: hidden;
+           display: grid; grid-template-columns: 105mm 105mm 105mm; page-break-after: always; break-after: page; }
+  @media screen { .sheet { margin: 6mm auto; box-shadow: 0 1mm 4mm rgba(0,0,0,.35); } }
+  .sheet::before, .sheet::after { content: ""; position: absolute; left: 0; right: 0; height: 5mm; background: #d4d4d4; z-index: 0; }
+  .sheet::before { top: 0; } .sheet::after { bottom: 0; }
+  .panel { position: relative; padding: 8mm 6.5mm 8mm; z-index: 1; overflow: hidden; }
+
+  /* garis lipat & garis gunting */
+  .fold { position: absolute; top: 5mm; bottom: 5mm; width: 0; border-left: .2mm solid #c8c8c8; z-index: 2; }
+  .cutv { position: absolute; top: 5mm; bottom: 5mm; width: 0; border-left: .3mm dashed #888; z-index: 2; }
+  .cutv span { position: absolute; top: 69mm; left: -2mm; transform: translateY(-50%); background: #fff; font-size: 9pt; line-height: 1; padding: .6mm 0; }
+
+  h2 { font-size: 7.6pt; font-weight: 800; letter-spacing: .03em; margin: 0 0 1.2mm; padding-bottom: .5mm; border-bottom: .3mm solid #111; }
+  h2 + * { margin-top: 0; }
+  .gap { margin-top: 2.4mm; }
+  p { margin: 0 0 1mm; text-align: justify; hyphens: auto; }
+  ol, ul { margin: 0 0 1mm 3.6mm; }
+  li { margin: 0 0 .55mm; text-align: justify; hyphens: auto; }
+  ul.dash { list-style: none; margin-left: 0; }
+  ul.dash li { position: relative; padding-left: 2.4mm; }
+  ul.dash li::before { content: "-"; position: absolute; left: 0; }
+  .key { display: inline-block; font-size: 5.6pt; font-weight: 700; border: .25mm solid #111; border-radius: .8mm; padding: 0 .7mm; line-height: 1.3; white-space: nowrap; }
+  .small { font-size: 5.8pt; color: #333; }
+  .box { border: .3mm solid #111; border-radius: 1.2mm; padding: 1.1mm 1.6mm; margin: 1.2mm 0; }
+
+  /* kartu */
+  .kartu h1 { font-size: 12pt; font-weight: 800; margin-bottom: 2.4mm; }
+  .kartu h3 { font-size: 7.8pt; font-weight: 800; margin-bottom: 1.2mm; }
+  .field { display: grid; grid-template-columns: 26mm 2mm 1fr; align-items: end; font-size: 6.3pt; font-weight: 600; margin-bottom: 1.6mm; }
+  .field .v { border-bottom: .25mm dotted #222; height: 4mm; }
+  /* garis potong horizontal: posisi sama persis di sisi depan & belakang */
+  .cuth { position: absolute; left: 0; right: 0; top: 74mm; border-top: .3mm dashed #888; z-index: 2; }
+  .cuth span { position: absolute; left: 50%; top: 0; transform: translate(-50%, -55%); background: #fff; padding: 0 1mm; font-size: 9pt; line-height: 1; }
+  .half { position: absolute; left: 6.5mm; right: 6.5mm; }
+  .half.atas { top: 8mm; }
+  .half.bawah { top: 78mm; }
+
+  /* sampul */
+  .cover { display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; padding: 12mm 6.5mm 11mm; }
+  .cover .logo { width: 21mm; }
+  .cover .t1 { font-size: 13pt; font-weight: 800; letter-spacing: .02em; line-height: 1.1; }
+  .cover .t2 { font-size: 7pt; letter-spacing: .2em; color: #444; margin-top: .8mm; }
+  .cover .img { width: 50mm; }
+  .cover .model { font-size: 11.5pt; font-weight: 800; }
+  .cover .spec { font-size: 7.2pt; font-weight: 600; margin-top: .6mm; }
+  .cover .fn { font-size: 6pt; letter-spacing: .06em; margin-top: 1.6mm; color: #444; }
+  .cover .bk { font-size: 10pt; font-weight: 800; letter-spacing: .05em; border-top: .35mm solid #111; padding-top: 2mm; width: 78mm; }
+
+  /* panel kontrol & bagian */
+  figure svg { display: block; width: 100%; height: auto; }
+  .fungsi li { margin-bottom: .4mm; font-size: 6.4pt; line-height: 1.3; }
+  .fungsi b { display: block; }
+
+  /* ketentuan */
+  .terms { font-size: 6.6pt; line-height: 1.36; }
+  .terms h4 { font-size: 6.5pt; font-weight: 800; margin: 1.6mm 0 .5mm; }
+  .terms h4:first-child { margin-top: 0; }
+  .terms li { margin-bottom: .6mm; }
+  .terms h4 { margin-top: 2.2mm; }
+</style>
+</head>
+<body>
+
+<!-- =============================== OUTSIDE =============================== -->
+<section class="sheet">
+  <!-- Panel 1: After-Sales Service Card -->
+  <div class="panel kartu">
+   <div class="half atas">
+    <h1>After-Sales Service Card</h1>
+    <h3>After-Sales Service / Store Copy</h3>
+    <div class="field"><span>Customer Name</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Address</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Phone / Mobile</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Brand and Model</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Serial Number</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Store Name</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Date of Purchase</span><span>:</span><span class="v"></span></div>
+   </div>
+    <div class="cuth"><span>✂</span></div>
+   <div class="half bawah">
+    <h3>Customer Copy</h3>
+    <div class="field"><span>Customer Name</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Address</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Phone / Mobile</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Brand and Model</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Serial Number</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Store Name</span><span>:</span><span class="v"></span></div>
+    <div class="field"><span>Date of Purchase</span><span>:</span><span class="v"></span></div>
+   </div>
+  </div>
+
+  <!-- Panel 2: Package contents, parts, buttons -->
+  <div class="panel">
+    <h2>PACKAGE CONTENTS</h2>
+    <ul class="dash">
+      <li>1 Unit Finito Multifunction Rice Cooker RC-002 (with lid)</li>
+      <li>Instruction Manual</li>
+      <li>Warranty Card</li>
+    </ul>
+    <h2 class="gap">PART NAMES</h2>
+    <figure style="width:88%;margin:0 auto">
+      <svg viewBox="0 0 1200 600" font-family="Inter, sans-serif" font-size="40" font-weight="600">
+        <image href="assets/produk.jpg" x="320" y="0" width="560" height="560"/>
+        <g stroke="#111" stroke-width="3.5" fill="#111">
+          <line x1="600" y1="40"  x2="900" y2="40"/><circle cx="600" cy="40" r="7"/>
+          <line x1="740" y1="120" x2="900" y2="120"/><circle cx="740" cy="120" r="7"/>
+          <line x1="485" y1="130" x2="310" y2="130"/><circle cx="485" cy="130" r="7"/>
+          <line x1="440" y1="330" x2="310" y2="330"/><circle cx="440" cy="330" r="7"/>
+          <line x1="520" y1="448" x2="310" y2="448"/><circle cx="520" cy="448" r="7"/>
+          <line x1="720" y1="530" x2="900" y2="530"/><circle cx="720" cy="530" r="7"/>
+        </g>
+        <text x="912" y="54">1. Handle</text>
+        <text x="912" y="134">2. Lid</text>
+        <text x="298" y="144" text-anchor="end">3. Steam vent</text>
+        <text x="298" y="344" text-anchor="end">4. Main body</text>
+        <text x="298" y="462" text-anchor="end">5. Control panel</text>
+        <text x="912" y="544">6. Base</text>
+      </svg>
+    </figure>
+    <p class="small">Inside: non-stick <b>inner pot</b> with <b>MAX</b> line, <b>built into the main body and not removable</b>.</p>
+
+    <h2 class="gap">BUTTON FUNCTIONS</h2>
+    <figure style="margin-bottom:1mm">
+      <svg viewBox="0 0 520 96" font-family="Inter, sans-serif" font-weight="700" text-anchor="middle">
+        <rect x="2" y="2" width="516" height="92" rx="14" fill="#f1f1f1" stroke="#999" stroke-width="2"/>
+        <g font-size="17">
+          <text x="55" y="44">COOK</text><text x="55" y="66">RICE</text>
+          <text x="152" y="44">COOK</text><text x="152" y="66">PORRIDGE</text>
+          <circle cx="260" cy="48" r="40" fill="none" stroke="#111" stroke-width="2.5"/>
+          <text x="260" y="42" font-size="18">SELECT</text><line x1="228" y1="49" x2="292" y2="49" stroke="#111" stroke-width="2.5"/><text x="260" y="70" font-size="18">STOP</text>
+          <text x="365" y="44">HOT</text><text x="365" y="66">POT</text>
+          <text x="460" y="44">KEEP</text><text x="460" y="66">WARM</text>
+        </g>
+      </svg>
+    </figure>
+    <ol class="fungsi">
+      <li><b>COOK RICE</b>Cooks rice in approx. 25–30 minutes, then switches to KEEP WARM automatically.</li>
+      <li><b>COOK PORRIDGE</b>Cooks rice porridge, mung bean porridge, or oatmeal in approx. 15–20 minutes, then switches to KEEP WARM automatically.</li>
+      <li><b>SELECT / STOP</b>Press repeatedly to select a function; press and hold to stop.</li>
+      <li><b>HOT POT</b>Cooks continuously for noodles, soup, and vegetables; does not switch to KEEP WARM. Must be stopped manually.</li>
+      <li><b>KEEP WARM</b>Keeps cooked food warm.</li>
+    </ol>
+  </div>
+
+  <!-- Panel 3: Cover -->
+  <div class="panel cover">
+    <img class="logo" src="assets/logo-finito.png" alt="Finito">
+    <div><div class="t1">MULTIFUNCTION<br>RICE COOKER</div><div class="t2">ELECTRIC RICE COOKER</div></div>
+    <img class="img" src="assets/produk.jpg" alt="Finito Multifunction Rice Cooker">
+    <div><div class="model">MODEL : RC-002</div><div class="spec">220V, 500Watt, 50Hz</div>
+      <div class="fn">COOK RICE • COOK PORRIDGE • HOT POT • KEEP WARM</div></div>
+    <div class="bk">INSTRUCTION MANUAL</div>
+  </div>
+
+  <div class="cutv" style="left:105mm"><span>✂</span></div>
+  <div class="fold" style="left:210mm"></div>
+</section>
+
+<!-- =============================== INSIDE =============================== -->
+<section class="sheet">
+  <!-- Panel 4: Warnings -->
+  <div class="panel">
+    <h2>WARNING!</h2>
+    <ol>
+      <li>Use a <b>220V~ 50Hz</b> power supply as stated on the rating label, from a dedicated socket with proper <b>earthing (grounding)</b>.</li>
+      <li>To prevent electric shock, <b>do not immerse</b> the appliance, cord, or plug in water, and do not place the appliance under running tap water. The inner pot is built into the body.</li>
+      <li>Do not touch the plug or operate the appliance with wet hands.</li>
+      <li>If the power cord is damaged, it must be replaced by an authorized service center or a similarly qualified person. Do not use the appliance if the cord, plug, or body is damaged.</li>
+      <li>Do not disassemble, repair, or modify the appliance yourself.</li>
+      <li>This appliance can be used by children aged 8 years and above and persons with reduced physical, sensory, or mental capabilities only if they are supervised or have been instructed on safe use. Children shall not play with the appliance. Keep out of reach of children under 8 years.</li>
+      <li><b>Surfaces become hot</b> during and shortly after use. Do not touch the lid or the inner pot.</li>
+      <li><b>Hot steam</b> comes out of the steam vent. Keep face and hands away, and do not cover the steam vent.</li>
+      <li>Do not move the appliance while it is operating or contains hot food/liquid.</li>
+      <li>Place on a flat, dry, heat-resistant surface, at least 10 cm from walls, away from open flames and flammable materials.</li>
+      <li>Do not operate the appliance with an empty pot. Contents must <b>not exceed the MAX line</b>.</li>
+      <li>Do not attempt to remove the inner pot, and do not place the appliance on a stove or in a <i>microwave</i>.</li>
+      <li>For indoor household use only. Not intended to be operated by an external timer or remote control system.</li>
+      <li>Unplug after use and before cleaning by holding the plug, not by pulling the cord.</li>
+      <li>A little smoke or odor may appear during first use; this is normal and disappears after a few uses.</li>
+    </ol>
+  </div>
+
+  <!-- Panel 5: Instructions + care -->
+  <div class="panel">
+    <h2>OPERATING INSTRUCTIONS</h2>
+    <ol>
+      <li>Before first use, clean the inside of the pot with a soft sponge and a little detergent, then wipe several times with a damp cloth until clean and dry it. Wash the lid separately.</li>
+      <li>Wash the rice in a separate container, then put it into the inner pot. Pour in water with a cup/container as desired; <b>do not fill directly under the tap</b> and <b>do not exceed the MAX line</b>.</li>
+      <li>Wipe off any water or rice spilled on the pot rim or body. Level the rice, then close the lid.</li>
+      <li>Plug in. Press <span class="key">SELECT/STOP</span> repeatedly until the desired function indicator lights up (<b>COOK RICE</b>, <b>COOK PORRIDGE</b>, <b>HOT POT</b>, or <b>KEEP WARM</b>). Operation starts automatically.</li>
+      <li><b>COOK RICE</b> (approx. 25–30 min) and <b>COOK PORRIDGE</b> (approx. 15–20 min) switch to <b>KEEP WARM</b> automatically when done. Times may vary with the amount of contents. Let the rice rest for about 10 minutes before opening the lid for a fluffier result.</li>
+      <li><b>HOT POT keeps cooking and does not switch to KEEP WARM.</b> Supervise while cooking, do not let it boil dry, and stop it manually.</li>
+      <li>To stop, press and hold <span class="key">SELECT/STOP</span>, then unplug.</li>
+    </ol>
+    <div class="box small">If the appliance switches off by itself while cooking (e.g. boiled dry), the overheat protection has activated. Unplug, let it cool, check the pot contents, then use again.</div>
+
+    <h2 class="gap">CARE AND MAINTENANCE</h2>
+    <ol>
+      <li>Unplug and let the appliance cool before cleaning.</li>
+      <li>Clean the inside of the pot with a soft sponge and a little detergent, then wipe with a damp cloth until clean. Pour out remaining water by tilting the appliance gently; keep water away from the control panel and the bottom of the appliance.</li>
+      <li>Wash the lid separately. Do not use steel wool or sharp objects that may damage the non-stick coating.</li>
+      <li>Wipe the outer body with a damp cloth, then dry. Do not immerse the appliance or wash it under the tap.</li>
+      <li>White scale (water minerals) on the pot bottom: fill with water and white vinegar, heat briefly with HOT POT, pour out, then wipe clean.</li>
+      <li>Make sure all parts are dry before use or storage.</li>
+    </ol>
+  </div>
+
+  <!-- Panel 6: After-sales terms (back of card) -->
+  <div class="panel terms">
+   <div class="half atas">
+    <h4>NOTICE :</h4>
+    <ul class="dash">
+      <li>The after-sales warranty is valid for 1 (one) year from the date of purchase.</li>
+      <li>The free after-sales warranty for 1 year covers replacement / repair service of the engine / motor and damage to covered spare parts, namely spare parts and power cord.</li>
+      <li>The after-sales warranty is only valid if the customer copy has been completely filled in, signed, and stamped by the store.</li>
+      <li>The after-sales warranty applies to electronic and telematics products distributed by PT. Cahaya Anugrah Primaniaga and is valid throughout Indonesia.</li>
+      <li>To make an after-sales service claim, the user must bring the product and show the after-sales service card, packaging, and purchase receipt / invoice.</li>
+      <li>The after-sales warranty only covers damage to the engine / motor and covered spare parts caused by factory defects / production process, with the factory seal on the product still intact.</li>
+    </ul>
+   </div>
+    <div class="cuth"><span>✂</span></div>
+   <div class="half bawah">
+    <h4>AFTER-SALES SERVICE CLAIM PROCEDURE :</h4>
+    <ul class="dash">
+      <li>The customer comes to the nearest after-sales service center during working hours, bringing the claim requirements.</li>
+    </ul>
+    <h4>AFTER-SALES SERVICE IS VOID IF :</h4>
+    <ul class="dash">
+      <li>The after-sales warranty period of the product has expired.</li>
+      <li>The customer cannot show the after-sales service card, packaging, and purchase receipt / invoice when submitting a warranty claim.</li>
+      <li>Damage to the casing / cover / lid / handle, container, etc., or damage to the engine / motor and covered spare parts due to misuse / improper maintenance / dropping / impact / natural disasters.</li>
+      <li>The serial number / model / type of the product differs, or the warranty card is damaged / altered / has erasure marks / is incomplete and has no store stamp.</li>
+      <li>The factory seal on the product is broken, or the engine / motor / spare parts / power cord has been repaired elsewhere or modified.</li>
+      <li>Damage caused by unstable power supply / voltage during use.</li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="fold" style="left:105mm"></div>
+  <div class="cutv" style="left:210mm"><span>✂</span></div>
+</section>
+
+</body>
+</html>
